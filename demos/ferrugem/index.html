@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ferrugem Barber | Barbearia desde 2020</title>
+  <meta name="description" content="Ferrugem Barber, barbearia desde 2020 com duas unidades em Curitiba, uma delas no CIC Sabará. Corte, degradê, barba, sobrancelha e desenho. Agende online.">
+  <meta name="theme-color" content="#1C1A19">
+
+  <!-- Ícones -->
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="assets/logos/svg/ferrugem-icone.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/logos/png/ferrugem-icone-180.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Proposta publicada junto das demos: não deve aparecer no Google como site oficial. Tire o noindex quando for para o domínio dele. -->
+  <meta name="robots" content="noindex">
+
+  <!-- Compartilhamento (WhatsApp, Instagram, Facebook). Quando for para o domínio próprio, troque este endereço pelo novo -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Ferrugem Barber">
+  <meta property="og:title" content="Ferrugem Barber | Barbearia desde 2020">
+  <meta property="og:description" content="Corte preciso, do jeito que você pediu. Agende online.">
+  <meta property="og:url" content="https://gustavovolpato.github.io/GustavoVolpatoSITE/demos/ferrugem/">
+  <meta property="og:image" content="https://gustavovolpato.github.io/GustavoVolpatoSITE/demos/ferrugem/assets/logos/png/ferrugem-perfil-instagram-1080.png">
+  <meta property="og:image:width" content="1080">
+  <meta property="og:image:height" content="1080">
+  <meta name="twitter:card" content="summary">
+
+  <!-- Dados para o Google (troque os mesmos placeholders do js/main.js) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["HairSalon", "LocalBusiness"],
+        "name": "Ferrugem Barber – 1ª unidade",
+        "description": "Barbearia desde 2020.",
+        "foundingDate": "2020",
+        "image": "https://gustavovolpato.github.io/GustavoVolpatoSITE/demos/ferrugem/assets/fotos/fachada.jpg",
+        "logo": "https://gustavovolpato.github.io/GustavoVolpatoSITE/demos/ferrugem/assets/logos/png/ferrugem-icone-512.png",
+        "url": "https://gustavovolpato.github.io/GustavoVolpatoSITE/demos/ferrugem/",
+        "telephone": "+55-41-99787-0076",
+        "address": { "@type": "PostalAddress", "streetAddress": "Rua Desembargador Ernani Guarita Cartaxo, 585", "addressLocality": "Curitiba", "addressRegion": "PR", "postalCode": "[CEP]", "addressCountry": "BR" },
+        "openingHours": "[HORARIO_SCHEMA]",
+        "sameAs": ["https://instagram.com/ferrugem_barbershop_"]
+      },
+      {
+        "@type": ["HairSalon", "LocalBusiness"],
+        "name": "Ferrugem Barber – CIC Sabará",
+        "description": "Barbearia desde 2020.",
+        "foundingDate": "2020",
+        "logo": "https://gustavovolpato.github.io/GustavoVolpatoSITE/demos/ferrugem/assets/logos/png/ferrugem-icone-512.png",
+        "url": "https://gustavovolpato.github.io/GustavoVolpatoSITE/demos/ferrugem/",
+        "telephone": "+55-41-99787-0076",
+        "address": { "@type": "PostalAddress", "streetAddress": "Rua Jair Silveira, 135", "addressLocality": "Curitiba", "addressRegion": "PR", "postalCode": "[CEP]", "addressCountry": "BR" },
+        "openingHours": "[HORARIO_SCHEMA]",
+        "sameAs": ["https://instagram.com/ferrugem_barbershop_"]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/fotos/interior-espelhos-led.webp" type="image/webp">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Ícones SVG de traço simples, reutilizados na página -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9.2 8.6c.3 2.6 2.6 5 5.2 5.4l1.2-1.3 2 1-.4 1.6c-3.8.4-8.4-4-8-8l1.6-.4 1 2z"/></symbol>
+    <symbol id="i-tesoura" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1 20 20M8.1 15.9 20 4"/></symbol>
+    <symbol id="i-degrade" viewBox="0 0 24 24"><path d="M4 5h16M4 9.5h12M4 14h8M4 18.5h4"/></symbol>
+    <symbol id="i-navalha" viewBox="0 0 24 24"><path d="M3 15.5 13.5 5H21v3L10.5 18.5"/><path d="M10.5 18.5 7 15M3 15.5 7 15l-1.5 6L3 15.5z"/></symbol>
+    <symbol id="i-combo" viewBox="0 0 24 24"><circle cx="5.5" cy="6.5" r="2.5"/><circle cx="5.5" cy="17.5" r="2.5"/><path d="M7.4 8.2 14 14.5M7.4 15.8 14 9.5"/><path d="M15 12h6M18 9v6"/></symbol>
+    <symbol id="i-sobrancelha" viewBox="0 0 24 24"><path d="M3 13c3-4.5 9-6 18-3"/><path d="M6 17c2.5 1.4 5 1.4 7.5 0"/></symbol>
+    <symbol id="i-risca" viewBox="0 0 24 24"><path d="M12 3a8 8 0 0 0-8 8v3a7 7 0 0 0 7 7h2a7 7 0 0 0 7-7v-3a8 8 0 0 0-8-8z"/><path d="M8 10l4 3 4-5"/></symbol>
+    <symbol id="i-agenda" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 14.5l2.5 2.5 4.5-4.5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></symbol>
+    <symbol id="i-alvo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6"/></symbol>
+  </svg>
+
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- 1. CABEÇALHO -->
+  <header class="topo" id="topo">
+    <div class="topo-miolo">
+      <a class="marca" href="#inicio" aria-label="Ferrugem Barber, início">
+        <img src="assets/logos/svg/ferrugem-horizontal-fundo-escuro.svg" alt="" width="118" height="44">
+      </a>
+      <nav class="nav" id="menu" aria-label="Principal">
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="btn btn-ferrugem btn-topo" href="https://chat.inbarberapp.com/?id=c1a6c1a0-3f1a-45c0-b285-69c393c217dc" data-agendar target="_blank" rel="noopener">Agendar</a>
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span></button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- 2. HERO -->
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <picture>
+        <source srcset="assets/fotos/interior-espelhos-led.webp" type="image/webp">
+        <img class="hero-foto" src="assets/fotos/interior-espelhos-led.jpg" alt="Salão da Ferrugem Barber com espelhos iluminados por LED" width="1200" height="1588" fetchpriority="high">
+      </picture>
+      <div class="hero-miolo">
+        <p class="sobretitulo">Desde 2020</p>
+        <h1 id="hero-titulo" class="letreiro">Corte preciso, do jeito que você pediu.</h1>
+        <div class="acoes">
+          <a class="btn btn-ferrugem" href="https://chat.inbarberapp.com/?id=c1a6c1a0-3f1a-45c0-b285-69c393c217dc" data-agendar target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-agenda"/></svg>Agendar horário</a>
+          <a class="btn btn-contorno" href="#galeria">Ver cortes</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SERVIÇOS E PREÇOS -->
+    <section class="secao secao-clara" id="servicos" aria-labelledby="servicos-titulo">
+      <div class="miolo">
+        <header class="cab" data-revela>
+          <p class="sobretitulo">Serviços</p>
+          <h2 id="servicos-titulo" class="letreiro">Escolha e agende</h2>
+        </header>
+        <div class="servicos">
+          <article class="servico" data-revela>
+            <svg class="servico-ico" aria-hidden="true"><use href="#i-tesoura"/></svg>
+            <h3>Corte</h3>
+            <p class="preco">[PREÇO]</p>
+            <a class="btn btn-ferrugem btn-p" href="https://chat.inbarberapp.com/?id=c1a6c1a0-3f1a-45c0-b285-69c393c217dc" data-agendar target="_blank" rel="noopener">Agendar</a>
+          </article>
+          <article class="servico" data-revela style="--atraso:.05s">
+            <svg class="servico-ico" aria-hidden="true"><use href="#i-degrade"/></svg>
+            <h3>Degradê</h3>
+            <p class="preco">[PREÇO]</p>
+            <a class="btn btn-ferrugem btn-p" href="https://chat.inbarberapp.com/?id=c1a6c1a0-3f1a-45c0-b285-69c393c217dc" data-agendar target="_blank" rel="noopener">Agendar</a>
+          </article>
+          <article class="servico" data-revela style="--atraso:.1s">
+            <svg class="servico-ico" aria-hidden="true"><use href="#i-navalha"/></svg>
+            <h3>Barba</h3>
+            <p class="preco">[PREÇO]</p>
+            <a class="btn btn-ferrugem btn-p" href="https://chat.inbarberapp.com/?id=c1a6c1a0-3f1a-45c0-b285-69c393c217dc" data-agendar target="_blank" rel="noopener">Agendar</a>
+          </article>
+          <article class="servico" data-revela>
+            <svg class="servico-ico" aria-hidden="true"><use href="#i-combo"/></svg>
+            <h3>Corte + Barba</h3>
+            <p class="preco">[PREÇO]</p>
+            <a class="btn btn-ferrugem btn-p" href="https://chat.inbarberapp.com/?id=c1a6c1a0-3f1a-45c0-b285-69c393c217dc" data-agendar target="_blank" rel="noopener">Agendar</a>
+          </article>
+          <article class="servico" data-revela style="--atraso:.05s">
+            <svg class="servico-ico" aria-hidden="true"><use href="#i-sobrancelha"/></svg>
+            <h3>Sobrancelha</h3>
+            <p class="preco">[PREÇO]</p>
+            <a class="btn btn-ferrugem btn-p" href="https://chat.inbarberapp.com/?id=c1a6c1a0-3f1a-45c0-b285-69c393c217dc" data-agendar target="_blank" rel="noopener">Agendar</a>
+          </article>
+          <article class="servico" data-revela style="--atraso:.1s">
+            <svg class="servico-ico" aria-hidden="true"><use href="#i-risca"/></svg>
+            <h3>Desenho / risca</h3>
+            <p class="preco">[PREÇO]</p>
+            <a class="btn btn-ferrugem btn-p" href="https://chat.inbarberapp.com/?id=c1a6c1a0-3f1a-45c0-b285-69c393c217dc" data-agendar target="_blank" rel="noopener">Agendar</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. GALERIA -->
+    <section class="secao secao-escura" id="galeria" aria-labelledby="galeria-titulo">
+      <div class="miolo">
+        <header class="cab" data-revela>
+          <p class="sobretitulo">Galeria</p>
+          <h2 id="galeria-titulo" class="letreiro">Feito na cadeira da Ferrugem</h2>
+        </header>
+        <div class="galeria">
+          <button class="g-item" type="button" data-revela>
+            <picture><source srcset="assets/fotos/corte-degrade-com-desenho.webp" type="image/webp"><img src="assets/fotos/corte-degrade-com-desenho.jpg" alt="Degradê com desenho na lateral, visto de trás" width="1200" height="1588" loading="lazy"></picture>
+          </button>
+          <button class="g-item" type="button" data-revela style="--atraso:.06s">
+            <picture><source srcset="assets/fotos/corte-degrade-com-risca.webp" type="image/webp"><img src="assets/fotos/corte-degrade-com-risca.jpg" alt="Degradê com risca lateral, visto de lado" width="1200" height="1588" loading="lazy"></picture>
+          </button>
+          <button class="g-item" type="button" data-revela style="--atraso:.12s">
+            <picture><source srcset="assets/fotos/corte-preciso.webp" type="image/webp"><img src="assets/fotos/corte-preciso.jpg" alt="Corte com degradê baixo e acabamento marcado na testa" width="1200" height="1476" loading="lazy"></picture>
+          </button>
+        </div>
+        <p class="centro"><a class="btn btn-contorno" href="https://instagram.com/ferrugem_barbershop_" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-insta"/></svg>Mais cortes no Instagram</a></p>
+      </div>
+    </section>
+
+    <!-- 5. SOBRE -->
+    <section class="secao secao-clara" id="sobre" aria-labelledby="sobre-titulo">
+      <div class="miolo sobre">
+        <div class="sobre-texto" data-revela>
+          <p class="sobretitulo">Sobre</p>
+          <h2 id="sobre-titulo" class="letreiro">Desde 2020 na régua</h2>
+          <p class="texto">A Ferrugem Barber abriu as portas em 2020. Três palavras estão nos quadros da nossa parede e guiam cada atendimento:</p>
+          <ul class="valores">
+            <li><svg aria-hidden="true"><use href="#i-alvo"/></svg><b>Foco</b></li>
+            <li><svg aria-hidden="true"><use href="#i-escudo"/></svg><b>Disciplina</b></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><b>Execução</b></li>
+          </ul>
+        </div>
+        <div class="sobre-fotos">
+          <picture class="sf-1" data-revela><source srcset="assets/fotos/sala-de-espera-quadros.webp" type="image/webp"><img src="assets/fotos/sala-de-espera-quadros.jpg" alt="Sala de espera com quadros de águia, leão e lobo escritos Foco, Disciplina e Execução" width="1200" height="1588" loading="lazy"></picture>
+          <picture class="sf-2" data-revela style="--atraso:.08s"><source srcset="assets/fotos/interior-espelhos-led-cliente.webp" type="image/webp"><img src="assets/fotos/interior-espelhos-led-cliente.jpg" alt="Cliente sendo atendido em frente aos espelhos com LED" width="1200" height="1476" loading="lazy"></picture>
+          <picture class="sf-3" data-revela style="--atraso:.16s"><source srcset="assets/fotos/interior-geral.webp" type="image/webp"><img src="assets/fotos/interior-geral.jpg" alt="Vista geral do salão com as cadeiras de barbeiro" width="1200" height="887" loading="lazy"></picture>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTATO E LOCALIZAÇÃO -->
+    <section class="secao secao-cinza" id="contato" aria-labelledby="contato-titulo">
+      <div class="miolo contato">
+        <div data-revela>
+          <p class="sobretitulo">Contato</p>
+          <h2 id="contato-titulo" class="letreiro">Vem pra Ferrugem</h2>
+          <ul class="dados">
+            <li data-unidade="0"><svg aria-hidden="true"><use href="#i-pin"/></svg><span><small data-u-nome>1ª unidade</small><span data-u-end>Rua Desembargador Ernani Guarita Cartaxo, 585, Curitiba – PR</span></span></li>
+            <li data-unidade="1"><svg aria-hidden="true"><use href="#i-pin"/></svg><span><small data-u-nome>2ª unidade · CIC Sabará</small><span data-u-end>Rua Jair Silveira, 135, Curitiba – PR</span></span></li>
+            <li><svg aria-hidden="true"><use href="#i-relogio"/></svg><span><small>Horário</small><span data-config="horario">[HORÁRIO]</span></span></li>
+            <li><svg aria-hidden="true"><use href="#i-zap"/></svg><span><small>WhatsApp</small><a href="#" data-wa data-config="whatsappTexto" target="_blank" rel="noopener">(41) 99787-0076</a></span></li>
+            <li><svg aria-hidden="true"><use href="#i-insta"/></svg><span><small>Instagram</small><a href="https://instagram.com/ferrugem_barbershop_" target="_blank" rel="noopener">@ferrugem_barbershop_</a></span></li>
+          </ul>
+          <div class="acoes">
+            <a class="btn btn-ferrugem" href="https://chat.inbarberapp.com/?id=c1a6c1a0-3f1a-45c0-b285-69c393c217dc" data-agendar target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-agenda"/></svg>Agendar horário</a>
+          </div>
+          <div class="acoes acoes-chegar">
+            <a class="btn btn-contorno" href="#" data-como-chegar data-unidade="0" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Como chegar · 1ª unidade</a>
+            <a class="btn btn-contorno" href="#" data-como-chegar data-unidade="1" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Como chegar · CIC Sabará</a>
+          </div>
+        </div>
+        <div class="mapa" data-revela>
+          <!-- O js/main.js coloca aqui o iframe do Google Maps quando CONFIG.mapaEmbed estiver preenchido -->
+          <picture><source srcset="assets/fotos/fachada.webp" type="image/webp"><img src="assets/fotos/fachada.jpg" alt="Fachada da Ferrugem Barber com o letreiro Desde 2020" width="1200" height="1588" loading="lazy"></picture>
+          <p class="mapa-aviso">Mapa: [LINK_EMBED_MAPS]</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chamada final -->
+    <section class="chamada" aria-labelledby="chamada-titulo">
+      <div class="miolo chamada-miolo">
+        <h2 id="chamada-titulo" class="letreiro">Bora marcar o próximo?</h2>
+        <a class="btn btn-grafite" href="https://chat.inbarberapp.com/?id=c1a6c1a0-3f1a-45c0-b285-69c393c217dc" data-agendar target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-agenda"/></svg>Agendar horário</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. RODAPÉ -->
+  <footer class="rodape">
+    <div class="miolo rodape-miolo">
+      <img class="rodape-logo" src="assets/logos/svg/ferrugem-logo-fundo-claro.svg" alt="Ferrugem Barber, est. 2020" width="206" height="100" loading="lazy">
+      <nav class="rodape-links" aria-label="Rodapé">
+        <a href="#servicos">Serviços</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="rodape-insta" href="https://instagram.com/ferrugem_barbershop_" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-insta"/></svg>@ferrugem_barbershop_</a>
+      <p class="copy">© <span data-ano>2020</span> Ferrugem Barber</p>
+    </div>
+  </footer>
+
+  <a class="zap-flutuante" href="#" data-wa="Olá! Vim pelo site da Ferrugem Barber." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.7a10.7 10.7 0 0 1-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.7 10.7 0 1 1 16 26.7zm5.9-8c-.3-.2-1.9-1-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.7-.5z"/></svg>
+  </a>
+
+  <!-- Lightbox da galeria -->
+  <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Foto ampliada">
+    <button class="lb-x" type="button" aria-label="Fechar">×</button>
+    <button class="lb-seta lb-ant" type="button" aria-label="Foto anterior">‹</button>
+    <img alt="">
+    <button class="lb-seta lb-prox" type="button" aria-label="Próxima foto">›</button>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
