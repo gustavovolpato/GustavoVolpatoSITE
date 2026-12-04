@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página não encontrada | Gustavo Volpato</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#070a12">
+  <!-- Caminhos começando com / porque a 404 pode aparecer em qualquer endereço do site -->
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <style>
+    .erro { min-height: 100svh; display: grid; place-items: center; text-align: center; padding: 40px var(--gut); position: relative; overflow: hidden; isolation: isolate; }
+    .erro b { display: block; font-size: clamp(6rem, 22vw, 11rem); line-height: 1; font-weight: 800; letter-spacing: -.05em; }
+    .erro p { color: var(--suave); margin: 12px auto 28px; max-width: 40ch; }
+  </style>
+</head>
+<body data-raiz="/">
+  <main class="erro">
+    <span class="luz esq" aria-hidden="true"></span>
+    <span class="luz dir" aria-hidden="true"></span>
+    <div>
+      <b class="grad">404</b>
+      <h1 style="font-size:clamp(1.6rem,4vw,2.2rem)">Essa página não existe</h1>
+      <p>O endereço pode ter mudado. Volte pro início ou me chame no WhatsApp.</p>
+      <a class="btn btn-acento" href="/">Voltar ao início</a>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prumo Construções e Reformas | Curitiba (demonstração)</title>
+  <meta name="description" content="Site de demonstração de uma empreiteira em Curitiba, criado por Gustavo Volpato.">
+  <!-- Demonstração com nomes fictícios: não deve aparecer no Google como se fosse uma empresa real -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f2f2ef">
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../demo-base.css">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body data-raiz="../../">
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3zm-3.1 5.2c.2 0 .4 0 .6.4l.8 1.9c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.5.9 1.2 1.6 2 2.2.4.3.8.5 1.2.7.2.1.4.1.5-.1l.6-.8c.2-.2.3-.2.5-.1l1.8.9c.2.1.4.2.4.3.1.3 0 1-.4 1.4-.4.5-1.3.9-2 .8-1.6-.2-3.4-1.2-4.7-2.6-1.2-1.2-2.1-2.7-2.3-4.1-.1-.7.2-1.6.7-2.1.2-.3.6-.5.9-.5z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></symbol>
+    <symbol id="i-foto" viewBox="0 0 24 24"><path d="M9 3 7.2 5H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.2L15 3H9zm3 5a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M9 16.2l-4.2-4.2-1.4 1.4L9 19 21 7l-1.4-1.4z"/></symbol>
+    <symbol id="i-prumo" viewBox="0 0 24 24"><path d="M11 1h2v6h3l-4 15-4-15h3z"/></symbol>
+    <symbol id="i-casa" viewBox="0 0 24 24"><path d="M12 3 2 12h3v8h5v-6h4v6h5v-8h3z"/></symbol>
+    <symbol id="i-martelo" viewBox="0 0 24 24"><path d="M2 19.6 13.4 8.2l-.7-.7 1.4-1.4-2.1-2.1 3.5-3.5a3 3 0 0 1 4.2 0l-2.1 2.1 1.4 1.4-1.4 1.4.7.7 2.1-2.1 2.1 2.1-5 5-.7-.7L5.2 22.8z"/></symbol>
+    <symbol id="i-rolo" viewBox="0 0 24 24"><path d="M18 4V3a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V6h1v4H9v11a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-9h8V4h-3z"/></symbol>
+    <symbol id="i-telhado" viewBox="0 0 24 24"><path d="M12 3 1 12l1.3 1.5L4 12.1V21h16v-8.9l1.7 1.4L23 12zm6 16H6v-8.5l6-4.9 6 4.9z"/></symbol>
+    <symbol id="i-muro" viewBox="0 0 24 24"><path d="M3 4h18v4H3zm0 6h8v4H3zm10 0h8v4h-8zM3 16h18v4H3z"/></symbol>
+    <symbol id="i-chave" viewBox="0 0 24 24"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></symbol>
+  </svg>
+
+  <div class="demo-aviso">
+    <span>Site de demonstração criado por Gustavo Volpato. Empresa, obras e endereço são fictícios.</span>
+    <span class="links">
+      <a href="../../index.html#demos">← Voltar aos exemplos</a>
+      <a href="https://wa.me/5541995870516" data-zap="Olá, Gustavo! Vi a demonstração da empreiteira e quero um site assim.">Quero um site assim</a>
+    </span>
+  </div>
+
+  <header class="topo">
+    <div class="topo-miolo">
+      <a class="marca" href="#inicio">
+        <span class="marca-prumo" aria-hidden="true"><svg><use href="#i-prumo"/></svg></span>
+        <span><b>PRUMO</b><small>Construções e reformas</small></span>
+      </a>
+      <nav class="nav" id="menu" aria-label="Principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#como">Como trabalhamos</a>
+        <a href="#obras">Obras</a>
+        <a href="#orcamento">Orçamento</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="btn btn-acento btn-topo" href="https://wa.me/5541995870516" data-zap="Olá, Gustavo! Cliquei em “Pedir orçamento” na demonstração da empreiteira e quero um site assim.">Pedir orçamento</a>
+      <button class="menu-botao" type="button" data-menu-botao aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span></button>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="hero-grade">
+        <div>
+          <h1 id="hero-titulo">Construção e reforma em Curitiba, do <mark>alicerce</mark> ao acabamento.</h1>
+          <p class="lead">Obra com prazo combinado, orçamento detalhado item por item e um responsável que atende o seu telefone.</p>
+          <div class="hero-acoes">
+            <a class="btn btn-acento" href="https://wa.me/5541995870516" data-zap="Olá, Gustavo! Cliquei em “Pedir orçamento” na demonstração da empreiteira e quero um site assim.">
+              <svg aria-hidden="true"><use href="#i-zap"/></svg>Pedir orçamento
+            </a>
+            <a class="btn btn-linha" href="#obras">Ver obras</a>
+          </div>
+          <ul class="garantias">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Visita técnica e orçamento sem compromisso</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Prazo e valores por escrito antes de começar</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Curitiba e região metropolitana</li>
+          </ul>
+        </div>
+
+        <!-- Ilustração do canteiro: casa sendo erguida, guindaste e andaime -->
+        <div class="cena" aria-hidden="true">
+          <svg viewBox="0 0 560 460">
+            <defs>
+              <pattern id="tijolo" width="40" height="20" patternUnits="userSpaceOnUse">
+                <rect width="40" height="20" fill="#dccbbd"/>
+                <rect x="1" y="1" width="38" height="8" fill="#b85c38"/>
+                <rect x="-19" y="11" width="38" height="8" fill="#a6512f"/>
+                <rect x="21" y="11" width="38" height="8" fill="#a6512f"/>
+              </pattern>
+            </defs>
+            <rect width="560" height="460" fill="#e4e4e0"/>
+            <rect x="310" width="250" height="460" fill="#ffd400"/>
+            <rect y="390" width="560" height="70" fill="#cfcfca"/>
+            <rect y="390" width="560" height="6" fill="#b5b5ae"/>
+            <!-- guindaste -->
+            <rect x="468" y="70" width="20" height="320" fill="#141414"/>
+            <path d="M468 80 L488 100 L468 120 L488 140 L468 160 L488 180 L468 200 L488 220 L468 240 L488 260 L468 280 L488 300 L468 320 L488 340 L468 360 L488 380" fill="none" stroke="#ffd400" stroke-width="2.5"/>
+            <rect x="230" y="58" width="322" height="14" fill="#141414"/>
+            <path d="M236 58 v14 M256 58 v14 M276 58 v14 M296 58 v14 M316 58 v14 M336 58 v14 M356 58 v14 M376 58 v14 M396 58 v14 M416 58 v14 M436 58 v14" stroke="#ffd400" stroke-width="2"/>
+            <rect x="514" y="72" width="34" height="28" fill="#55554f"/>
+            <rect x="452" y="74" width="48" height="32" rx="3" fill="#ffd400" stroke="#141414" stroke-width="3"/>
+            <rect x="460" y="80" width="18" height="12" fill="#9fd3e6"/>
+            <line x1="290" y1="72" x2="290" y2="162" stroke="#141414" stroke-width="2.5"/>
+            <rect x="282" y="160" width="16" height="12" rx="2" fill="#141414"/>
+            <path d="M290 172 L260 196 M290 172 L320 196" stroke="#141414" stroke-width="2"/>
+            <rect x="256" y="196" width="68" height="34" fill="url(#tijolo)"/>
+            <rect x="252" y="230" width="76" height="7" fill="#8a5a2b"/>
+            <!-- areia e cone -->
+            <path d="M300 392 Q340 340 380 392Z" fill="#d6bd84"/>
+            <polygon points="168,392 180,350 192,392" fill="#ff7a1a"/>
+            <polygon points="174,372 186,372 188,380 172,380" fill="#fff"/>
+            <rect x="162" y="390" width="36" height="6" fill="#ff7a1a"/>
+            <!-- casa sendo erguida -->
+            <polygon points="70,236 300,236 300,262 330,262 330,300 360,300 360,392 70,392" fill="url(#tijolo)"/>
+            <rect x="66" y="228" width="238" height="10" fill="#9a9a94"/>
+            <rect x="104" y="264" width="84" height="8" fill="#9a9a94"/>
+            <rect x="110" y="272" width="72" height="62" fill="#2b2b2b"/>
+            <rect x="222" y="292" width="62" height="8" fill="#9a9a94"/>
+            <rect x="228" y="300" width="50" height="92" fill="#2b2b2b"/>
+            <!-- tesoura do telhado e o prumo -->
+            <path d="M56 236 L185 150 L314 236 Z M185 150 V236 M120 193 L150 236 M250 193 L220 236" fill="none" stroke="#8a5a2b" stroke-width="7" stroke-linejoin="round"/>
+            <line x1="152" y1="172" x2="152" y2="214" stroke="#141414" stroke-width="1.5"/>
+            <path d="M147 214 h10 l-5 14z" fill="#141414"/>
+            <!-- andaime -->
+            <g stroke="#141414" stroke-width="5">
+              <line x1="380" y1="210" x2="380" y2="392"/><line x1="440" y1="210" x2="440" y2="392"/>
+              <line x1="376" y1="262" x2="444" y2="262"/><line x1="376" y1="326" x2="444" y2="326"/>
+            </g>
+            <path d="M380 262 L440 326 M440 262 L380 326 M380 326 L440 390" stroke="#141414" stroke-width="2"/>
+            <rect x="372" y="254" width="76" height="9" fill="#ffd400" stroke="#141414" stroke-width="2"/>
+            <rect x="372" y="318" width="76" height="9" fill="#ffd400" stroke="#141414" stroke-width="2"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+    <div class="faixa-zebra" aria-hidden="true"></div>
+
+    <!-- ===================== SERVIÇOS ===================== -->
+    <section class="faixa" id="servicos" aria-labelledby="servicos-titulo">
+      <div class="miolo">
+        <div class="cab-secao" data-revela>
+          <h2 id="servicos-titulo">O que a gente faz</h2>
+          <p class="lead">Da casa nova ao conserto que ficou pra depois. Mão de obra própria e material comprado com nota.</p>
+        </div>
+        <div class="servicos" data-revela>
+          <article class="servico"><svg aria-hidden="true"><use href="#i-casa"/></svg><h3>Construção de casas</h3><p>Do projeto aprovado à entrega das chaves.</p></article>
+          <article class="servico"><svg aria-hidden="true"><use href="#i-martelo"/></svg><h3>Reformas completas</h3><p>Cozinha, banheiro, ampliação ou a casa inteira.</p></article>
+          <article class="servico"><svg aria-hidden="true"><use href="#i-rolo"/></svg><h3>Acabamento</h3><p>Piso, revestimento, gesso e pintura.</p></article>
+          <article class="servico"><svg aria-hidden="true"><use href="#i-telhado"/></svg><h3>Telhados</h3><p>Estrutura, telhas e calhas, novos ou reformados.</p></article>
+          <article class="servico"><svg aria-hidden="true"><use href="#i-muro"/></svg><h3>Muros e calçadas</h3><p>Muro, portão, calçada e área externa.</p></article>
+          <article class="servico"><svg aria-hidden="true"><use href="#i-chave"/></svg><h3>Pequenos reparos</h3><p>Infiltração, rachaduras e manutenção em geral.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== COMO TRABALHAMOS ===================== -->
+    <section class="faixa escuro" id="como" aria-labelledby="como-titulo">
+      <div class="miolo">
+        <div class="cab-secao" data-revela>
+          <h2 id="como-titulo">Como a gente trabalha</h2>
+          <p class="lead">Sem surpresa no meio do caminho: tudo combinado antes, tudo acompanhado durante.</p>
+        </div>
+        <ol class="passos">
+          <li data-revela><h3>Primeiro contato</h3><p>Você manda mensagem no WhatsApp contando o que precisa, com fotos do local.</p></li>
+          <li data-revela style="--atraso:.08s"><h3>Visita técnica</h3><p>A gente vai até a obra, mede, avalia e tira as dúvidas na hora.</p></li>
+          <li data-revela style="--atraso:.16s"><h3>Orçamento detalhado</h3><p>Cada etapa com valor e prazo, por escrito, pra você comparar com calma.</p></li>
+          <li data-revela style="--atraso:.24s"><h3>Obra acompanhada</h3><p>Você recebe fotos do andamento toda semana pelo WhatsApp.</p></li>
+        </ol>
+
+        <div class="andamento" data-revela>
+          <div>
+            <span class="selo">Obra em andamento</span>
+            <h3>Sobrado no Pinheirinho</h3>
+            <p>Do chão ao telhado: assim o cliente acompanha cada etapa da obra. Valores de exemplo.</p>
+          </div>
+          <div class="etapas">
+            <div class="etapa"><span>Fundação</span><span class="barra"><i style="--p:100%"></i></span><b>100%</b></div>
+            <div class="etapa"><span>Paredes</span><span class="barra"><i style="--p:100%"></i></span><b>100%</b></div>
+            <div class="etapa"><span>Laje e telhado</span><span class="barra"><i style="--p:70%"></i></span><b>70%</b></div>
+            <div class="etapa"><span>Instalações</span><span class="barra"><i style="--p:35%"></i></span><b>35%</b></div>
+            <div class="etapa"><span>Acabamento</span><span class="barra"><i style="--p:0%"></i></span><b>0%</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== OBRAS ===================== -->
+    <section class="faixa" id="obras" aria-labelledby="obras-titulo">
+      <div class="miolo">
+        <div class="cab-secao" data-revela>
+          <h2 id="obras-titulo">Algumas obras</h2>
+          <p class="lead">Fotos de exemplo: no site de verdade entram as fotos reais de cada obra.</p>
+        </div>
+        <!-- FOTOS: troque cada bloco .foto por <img src="..." alt="..."> -->
+        <div class="galeria">
+          <figure data-revela><div class="foto"><span><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto da obra</span></div><figcaption>Sobrado · Xaxim</figcaption></figure>
+          <figure data-revela style="--atraso:.06s"><div class="foto"><span><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto da obra</span></div><figcaption>Reforma de cozinha · Portão</figcaption></figure>
+          <figure data-revela style="--atraso:.12s"><div class="foto"><span><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto da obra</span></div><figcaption>Telhado · Fazendinha</figcaption></figure>
+          <figure data-revela><div class="foto"><span><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto da obra</span></div><figcaption>Casa térrea · Sítio Cercado</figcaption></figure>
+          <figure data-revela style="--atraso:.06s"><div class="foto"><span><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto da obra</span></div><figcaption>Banheiro · Novo Mundo</figcaption></figure>
+          <figure data-revela style="--atraso:.12s"><div class="foto"><span><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto da obra</span></div><figcaption>Muro e calçada · Capão Raso</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ORÇAMENTO ===================== -->
+    <section class="orcamento" id="orcamento" aria-labelledby="orc-titulo">
+      <div class="orcamento-miolo">
+        <div data-revela>
+          <h2 id="orc-titulo">Peça seu orçamento pelo WhatsApp</h2>
+          <p>A gente responde no mesmo dia útil e marca a visita técnica sem compromisso.</p>
+          <a class="btn btn-escuro" href="https://wa.me/5541995870516" data-zap="Olá, Gustavo! Cliquei em “Pedir orçamento” na demonstração da empreiteira e quero um site assim.">
+            <svg aria-hidden="true"><use href="#i-zap"/></svg>Pedir orçamento
+          </a>
+        </div>
+        <div class="lista-envio" data-revela style="--atraso:.1s">
+          <h3>O que mandar na mensagem</h3>
+          <ol>
+            <li>O bairro ou endereço da obra</li>
+            <li>O que você quer fazer (construir, reformar, consertar)</li>
+            <li>Fotos do local, se tiver</li>
+            <li>O melhor horário pra visita</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ONDE ATENDEMOS + DÚVIDAS ===================== -->
+    <section class="faixa" id="duvidas" aria-labelledby="duvidas-titulo">
+      <div class="miolo fim-grade">
+        <div data-revela>
+          <h2>Onde atendemos</h2>
+          <address>Escritório: Rua Exemplo, 456 · Capão Raso, Curitiba – PR<br>Obras em Curitiba e região metropolitana</address>
+          <!-- MAPA: no Google Maps, clique em Compartilhar > Incorporar um mapa, copie o <iframe> e cole no lugar deste bloco -->
+          <div class="mapa">
+            <svg aria-hidden="true"><use href="#i-pin"/></svg>
+            <a href="https://www.google.com/maps/search/?api=1&query=Cap%C3%A3o+Raso+Curitiba" target="_blank" rel="noopener">Abrir no Google Maps</a>
+          </div>
+          <dl class="horarios">
+            <div><dt>Segunda a sexta</dt><dd>7h30 às 17h30</dd></div>
+            <div><dt>Sábado</dt><dd>8h às 12h</dd></div>
+          </dl>
+        </div>
+        <div data-revela style="--atraso:.1s">
+          <h2 id="duvidas-titulo">Dúvidas</h2>
+          <div class="faq" style="margin-top:20px">
+            <details><summary>A visita antes do orçamento é paga?</summary><p>Não. A visita técnica é gratuita em Curitiba e região.</p></details>
+            <details><summary>Vocês trabalham com material incluso?</summary><p>Dos dois jeitos: só mão de obra ou com material. No orçamento, cada item aparece separado.</p></details>
+            <details><summary>Quanto tempo leva uma obra?</summary><p>Depende do tamanho. O prazo fica no orçamento, por escrito, antes de começar.</p></details>
+            <details><summary>Vocês emitem nota fiscal?</summary><p>Sim, emitimos nota fiscal de serviço.</p></details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape-miolo">
+      <p><strong>Prumo Construções e Reformas</strong><br>Rua Exemplo, 456 · Capão Raso, Curitiba – PR</p>
+      <p>Site de demonstração criado por <a href="../../index.html">Gustavo Volpato</a> <button type="button" data-cookies hidden>Cookies</button></p>
+    </div>
+  </footer>
+
+  <a class="zap-flutuante" href="https://wa.me/5541995870516" data-zap="Olá, Gustavo! Vi a demonstração da empreiteira e quero um site assim." aria-label="Conversar no WhatsApp">
+    <svg aria-hidden="true"><use href="#i-zap"/></svg>
+  </a>
+
+  <script src="../../assets/js/config.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

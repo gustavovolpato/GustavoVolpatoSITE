@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barbearia Pente Fino | Capão Raso, Curitiba (demonstração)</title>
+  <meta name="description" content="Site de demonstração de uma barbearia em Curitiba, criado por Gustavo Volpato.">
+  <!-- Demonstração com nomes fictícios: não deve aparecer no Google como se fosse uma barbearia real -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#111111">
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../demo-base.css">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body data-raiz="../../">
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3zm-3.1 5.2c.2 0 .4 0 .6.4l.8 1.9c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.5.9 1.2 1.6 2 2.2.4.3.8.5 1.2.7.2.1.4.1.5-.1l.6-.8c.2-.2.3-.2.5-.1l1.8.9c.2.1.4.2.4.3.1.3 0 1-.4 1.4-.4.5-1.3.9-2 .8-1.6-.2-3.4-1.2-4.7-2.6-1.2-1.2-2.1-2.7-2.3-4.1-.1-.7.2-1.6.7-2.1.2-.3.6-.5.9-.5z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></symbol>
+    <symbol id="i-foto" viewBox="0 0 24 24"><path d="M9 3 7.2 5H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.2L15 3H9zm3 5a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></symbol>
+    <symbol id="i-tesoura" viewBox="0 0 24 24"><path d="M9.64 7.64c.23-.5.36-1.05.36-1.64 0-2.21-1.79-4-4-4S2 3.79 2 6s1.79 4 4 4c.59 0 1.14-.13 1.64-.36L10 12l-2.36 2.36C7.14 14.13 6.59 14 6 14c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4c0-.59-.13-1.14-.36-1.64L12 14l7 7h3v-1L9.64 7.64zM6 8c-1.1 0-2-.89-2-2s.9-2 2-2 2 .89 2 2-.9 2-2 2zm0 12c-1.1 0-2-.89-2-2s.9-2 2-2 2 .89 2 2-.9 2-2 2zm6-7.5c-.28 0-.5-.22-.5-.5s.22-.5.5-.5.5.22.5.5-.22.5-.5.5zM19 3l-6 6 2 2 7-7V3z"/></symbol>
+  </svg>
+
+  <div class="demo-aviso">
+    <span>Site de demonstração criado por Gustavo Volpato. Nome, preços e endereço são fictícios.</span>
+    <span class="links">
+      <a href="../../index.html#demos">← Voltar aos exemplos</a>
+      <a href="https://wa.me/5541995870516" data-zap="Olá, Gustavo! Vi a demonstração da barbearia e quero um site assim.">Quero um site assim</a>
+    </span>
+  </div>
+
+  <header class="topo">
+    <div class="topo-miolo">
+      <a class="marca" href="#inicio">
+        <span class="marca-poste" aria-hidden="true"></span>
+        <span><b>Pente Fino</b><small>Barbearia</small></span>
+      </a>
+      <nav class="nav" id="menu" aria-label="Principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#espaco">O espaço</a>
+        <a href="#horario">Horário</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="btn btn-acento btn-topo" href="https://wa.me/5541995870516" data-zap="Olá, Gustavo! Cliquei em “Agendar” na demonstração da barbearia e quero um site assim.">Agendar</a>
+      <button class="menu-botao" type="button" data-menu-botao aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span></button>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="hero-grade">
+        <div>
+          <h1 id="hero-titulo">Corte na régua, <span>barba alinhada.</span></h1>
+          <p class="lead">Barbearia no Capão Raso com hora marcada pelo WhatsApp, café passado na hora e aquela conversa boa enquanto você espera.</p>
+          <div class="hero-acoes">
+            <a class="btn btn-acento" href="https://wa.me/5541995870516" data-zap="Olá, Gustavo! Cliquei em “Agendar pelo WhatsApp” na demonstração da barbearia e quero um site assim.">
+              <svg aria-hidden="true"><use href="#i-zap"/></svg>Agendar pelo WhatsApp
+            </a>
+            <a class="btn btn-linha" href="#servicos">Ver preços</a>
+          </div>
+          <p class="aberto"><i aria-hidden="true"></i>Terça a sábado · a partir das 8h</p>
+        </div>
+
+        <!-- Selo girando e poste de barbearia com as listras correndo -->
+        <div class="cena" aria-hidden="true">
+          <div class="selo-giro">
+            <svg class="texto" viewBox="0 0 300 300">
+              <path id="circulo" d="M150,150 m-118,0 a118,118 0 1,1 236,0 a118,118 0 1,1 -236,0" fill="none"/>
+              <text><textPath href="#circulo" textLength="735" lengthAdjust="spacing">BARBEARIA PENTE FINO • CAPÃO RASO • CURITIBA •</textPath></text>
+            </svg>
+            <div class="selo-miolo"><svg><use href="#i-tesoura"/></svg></div>
+          </div>
+          <div class="poste">
+            <span class="poste-tampa cima"></span>
+            <span class="poste-vidro"></span>
+            <span class="poste-tampa baixo"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVIÇOS E PREÇOS ===================== -->
+    <section class="faixa alt" id="servicos" aria-labelledby="servicos-titulo">
+      <div class="miolo">
+        <div class="quadro" data-revela>
+          <h2 id="servicos-titulo">Serviços e preços</h2>
+          <p class="lead">Preços de exemplo. No site de verdade, a tabela fica sempre atualizada.</p>
+          <ul class="precos">
+            <li><span><b>Corte masculino</b><small>40 min</small></span><span class="pontos"></span><span class="valor">R$ 45</span></li>
+            <li><span><b>Barba</b><small>30 min · toalha quente</small></span><span class="pontos"></span><span class="valor">R$ 35</span></li>
+            <li><span><b>Corte + barba</b><small>1h10</small></span><span class="pontos"></span><span class="valor">R$ 70</span></li>
+            <li><span><b>Corte infantil</b><small>até 10 anos</small></span><span class="pontos"></span><span class="valor">R$ 40</span></li>
+            <li><span><b>Pezinho</b><small>15 min</small></span><span class="pontos"></span><span class="valor">R$ 15</span></li>
+            <li><span><b>Sobrancelha</b><small>10 min</small></span><span class="pontos"></span><span class="valor">R$ 15</span></li>
+            <li><span><b>Hidratação de barba</b><small>20 min</small></span><span class="pontos"></span><span class="valor">R$ 30</span></li>
+            <li><span><b>Platinado</b><small>2h · sob consulta</small></span><span class="pontos"></span><span class="valor">R$ 120</span></li>
+          </ul>
+          <p class="nota">Pix, débito e crédito.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== O ESPAÇO ===================== -->
+    <section class="faixa" id="espaco" aria-labelledby="espaco-titulo">
+      <div class="miolo espaco">
+        <div data-revela>
+          <h2 id="espaco-titulo">Chega mais</h2>
+          <p>Três cadeiras, música boa e o jogo passando na TV. Aqui você marca o horário e é atendido na hora, sem fila.</p>
+          <ul class="mimos">
+            <li>Café passado na hora</li>
+            <li>Wi-Fi liberado</li>
+            <li>Jogo na TV</li>
+            <li>Estacionamento na rua</li>
+          </ul>
+        </div>
+        <!-- FOTOS: troque cada bloco .foto por <img src="..." alt="..."> -->
+        <div class="galeria">
+          <div class="foto" data-revela><span><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto das cadeiras</span></div>
+          <div class="foto" data-revela style="--atraso:.08s"><span><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto de um corte</span></div>
+          <div class="foto" data-revela style="--atraso:.16s"><span><svg aria-hidden="true"><use href="#i-foto"/></svg>Fachada</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== HORÁRIO E LOCALIZAÇÃO ===================== -->
+    <section class="faixa alt" id="horario" aria-labelledby="horario-titulo">
+      <div class="miolo local">
+        <div data-revela>
+          <h2 id="horario-titulo">Horário e endereço</h2>
+          <address>Rua Exemplo, 789 · Capão Raso, Curitiba – PR</address>
+          <dl class="horarios">
+            <div><dt>Segunda</dt><dd>Fechado</dd></div>
+            <div><dt>Terça a sexta</dt><dd>9h às 20h</dd></div>
+            <div><dt>Sábado</dt><dd>8h às 18h</dd></div>
+            <div><dt>Domingo</dt><dd>Fechado</dd></div>
+          </dl>
+        </div>
+        <!-- MAPA: no Google Maps, clique em Compartilhar > Incorporar um mapa, copie o <iframe> e cole no lugar deste bloco -->
+        <div class="mapa" data-revela style="--atraso:.1s">
+          <svg aria-hidden="true"><use href="#i-pin"/></svg>
+          <a href="https://www.google.com/maps/search/?api=1&query=Cap%C3%A3o+Raso+Curitiba" target="_blank" rel="noopener">Abrir no Google Maps</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DÚVIDAS ===================== -->
+    <section class="faixa" id="duvidas" aria-labelledby="duvidas-titulo">
+      <div class="miolo" style="max-width:820px">
+        <h2 id="duvidas-titulo" data-revela>Dúvidas</h2>
+        <div class="faq" style="margin-top:24px" data-revela>
+          <details><summary>Precisa agendar?</summary><p>É melhor agendar pelo WhatsApp pra garantir o horário. Se tiver cadeira livre, a gente atende na hora.</p></details>
+          <details><summary>Quais formas de pagamento?</summary><p>Pix, débito e crédito.</p></details>
+          <details><summary>Corta cabelo de criança?</summary><p>Sim, a partir de 3 anos, com toda a paciência do mundo.</p></details>
+          <details><summary>Dá pra remarcar?</summary><p>Dá, é só avisar pelo WhatsApp com pelo menos 2 horas de antecedência.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CHAMADA FINAL ===================== -->
+    <section class="final" aria-labelledby="final-titulo">
+      <div class="final-miolo">
+        <div>
+          <h2 id="final-titulo">Bora dar um trato no visual?</h2>
+          <p>Escolhe o horário e manda mensagem.</p>
+        </div>
+        <a class="btn" href="https://wa.me/5541995870516" data-zap="Olá, Gustavo! Cliquei em “Agendar” na demonstração da barbearia e quero um site assim.">
+          <svg aria-hidden="true"><use href="#i-zap"/></svg>Agendar pelo WhatsApp
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape-miolo">
+      <p><strong>Barbearia Pente Fino</strong><br>Rua Exemplo, 789 · Capão Raso, Curitiba – PR</p>
+      <p>Site de demonstração criado por <a href="../../index.html">Gustavo Volpato</a> <button type="button" data-cookies hidden>Cookies</button></p>
+    </div>
+  </footer>
+
+  <a class="zap-flutuante" href="https://wa.me/5541995870516" data-zap="Olá, Gustavo! Vi a demonstração da barbearia e quero um site assim." aria-label="Conversar no WhatsApp">
+    <svg aria-hidden="true"><use href="#i-zap"/></svg>
+  </a>
+
+  <script src="../../assets/js/config.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

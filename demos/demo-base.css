@@ -1,0 +1,141 @@
+/*
+  BASE DAS DEMOS — o que as três demonstrações têm em comum:
+  faixa de aviso no topo, topo com menu, botões, fotos e mapa de exemplo, perguntas,
+  rodapé, WhatsApp flutuante e aviso de cookies.
+  As cores e fontes de cada demo ficam no estilo.css da pasta dela, nas variáveis abaixo.
+*/
+
+:root {
+  --bg: #ffffff;
+  --bg-2: #f4f4f4;
+  --ink: #1b1b1b;
+  --suave: #5c5c5c;
+  --acento: #1b1b1b;
+  --acento-ink: #ffffff;
+  --card: #ffffff;
+  --linha: #e2e2e2;
+  --raio: 14px;
+  --gut: max(5vw, 16px);
+  --max: 1160px;
+  --fonte-titulo: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --fonte-texto: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 120px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 var(--fonte-texto); overflow-x: clip; }
+img, svg { max-width: 100%; display: block; }
+a { color: inherit; }
+h1, h2, h3 { font-family: var(--fonte-titulo); line-height: 1.08; letter-spacing: -.02em; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(2.2rem, 5.4vw, 3.6rem); }
+h2 { font-size: clamp(1.8rem, 3.6vw, 2.6rem); }
+h3 { font-size: 1.2rem; }
+p { margin: 0; }
+:focus-visible { outline: 3px solid var(--acento); outline-offset: 3px; }
+
+.faixa { padding: clamp(56px, 8vw, 100px) var(--gut); }
+.faixa.alt { background: var(--bg-2); }
+.miolo { max-width: var(--max); margin: 0 auto; }
+.lead { color: var(--suave); font-size: 1.1rem; max-width: 60ch; margin-top: 14px; }
+.cab-secao { margin-bottom: clamp(28px, 5vw, 48px); }
+
+/* ---------- Faixa de aviso: deixa claro que é uma demonstração ---------- */
+.demo-aviso { background: #0b0f14; color: #e8edf2; font: 600 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; padding: 10px var(--gut); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 16px; }
+.demo-aviso a { color: #4ade80; text-decoration: none; white-space: nowrap; }
+.demo-aviso a:hover { text-decoration: underline; }
+.demo-aviso .links { display: flex; gap: 18px; }
+
+/* ---------- Botões ---------- */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 50px; padding: 12px 24px; border-radius: 999px; font: 700 1rem/1.2 var(--fonte-texto); text-decoration: none; border: 2px solid transparent; cursor: pointer; transition: transform .15s, filter .15s; }
+.btn:hover { filter: brightness(1.08); }
+.btn:active { transform: scale(.98); }
+.btn svg { width: 20px; height: 20px; fill: currentColor; flex: none; }
+.btn-acento { background: var(--acento); color: var(--acento-ink); }
+.btn-linha { border-color: currentColor; background: transparent; color: var(--ink); }
+
+/* ---------- Topo ---------- */
+.topo { position: sticky; top: 0; z-index: 50; background: var(--bg); border-bottom: 1px solid transparent; transition: border-color .2s; }
+.topo.rolou { border-bottom-color: var(--linha); }
+.topo-miolo { max-width: var(--max); margin: 0 auto; padding: 12px var(--gut); display: flex; align-items: center; gap: 24px; }
+.marca { margin-right: auto; text-decoration: none; display: flex; align-items: center; gap: 10px; }
+.nav { display: flex; gap: 24px; }
+.nav a { text-decoration: none; color: var(--suave); font-weight: 600; font-size: .95rem; }
+.nav a:hover { color: var(--ink); }
+.topo .btn { min-height: 42px; padding: 8px 18px; font-size: .95rem; }
+.menu-botao { display: none; width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--linha); background: transparent; color: var(--ink); cursor: pointer; }
+.menu-botao span, .menu-botao span::before, .menu-botao span::after { display: block; width: 18px; height: 2px; background: currentColor; margin: 0 auto; position: relative; transition: transform .2s; }
+.menu-botao span::before, .menu-botao span::after { content: ""; position: absolute; left: 0; }
+.menu-botao span::before { top: -6px; }
+.menu-botao span::after { top: 6px; }
+.menu-aberto .menu-botao span { background: transparent; }
+.menu-aberto .menu-botao span::before { transform: translateY(6px) rotate(45deg); }
+.menu-aberto .menu-botao span::after { transform: translateY(-6px) rotate(-45deg); }
+@media (max-width: 860px) {
+  .menu-botao { display: block; }
+  .topo .btn-topo { display: none; }
+  .nav { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; gap: 0; background: var(--bg); border-bottom: 1px solid var(--linha); padding: 6px var(--gut) 18px; }
+  .nav a { padding: 14px 0; border-bottom: 1px solid var(--linha); font-size: 1.05rem; }
+  .menu-aberto .nav { display: flex; }
+}
+
+/* ---------- Fotos de exemplo (trocar pelas fotos reais do cliente) ---------- */
+.foto { position: relative; border-radius: var(--raio); overflow: hidden; background: var(--foto, #d9d9d9); display: grid; place-items: center; aspect-ratio: 4 / 3; color: rgb(0 0 0 / .45); }
+.foto::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(135deg, rgb(255 255 255 / .14) 0 2px, transparent 2px 14px); }
+.foto span { position: relative; display: grid; justify-items: center; gap: 6px; font: 600 .85rem/1.3 var(--fonte-texto); text-align: center; padding: 8px; }
+.foto svg { width: 30px; height: 30px; fill: currentColor; }
+
+/* ---------- Mapa de exemplo (trocar pelo mapa do Google do cliente) ---------- */
+.mapa { position: relative; border-radius: var(--raio); overflow: hidden; min-height: 300px; background-color: #e6ebe7;
+  background-image:
+    linear-gradient(90deg, transparent 38%, #fff 38%, #fff 42%, transparent 42%),
+    linear-gradient(0deg, transparent 55%, #fff 55%, #fff 60%, transparent 60%),
+    linear-gradient(28deg, transparent 72%, #cfe3d1 72%),
+    repeating-linear-gradient(90deg, transparent 0 46px, #f4f6f4 46px 48px),
+    repeating-linear-gradient(0deg, transparent 0 46px, #f4f6f4 46px 48px);
+  display: grid; place-items: center; }
+.mapa svg { width: 44px; height: 44px; fill: #d93025; margin-top: -30px; }
+.mapa a { position: absolute; left: 16px; bottom: 16px; background: #fff; color: #1a73e8; font: 700 .9rem var(--fonte-texto); text-decoration: none; padding: 10px 16px; border-radius: 999px; box-shadow: 0 6px 18px -8px rgb(0 0 0 / .4); }
+
+/* ---------- Horários ---------- */
+.horarios { margin: 0; display: grid; gap: 0; }
+.horarios div { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--linha); }
+.horarios dt { font-weight: 600; }
+.horarios dd { margin: 0; color: var(--suave); white-space: nowrap; }
+
+/* ---------- Perguntas ---------- */
+.faq details { border-bottom: 1px solid var(--linha); }
+.faq details:first-child { border-top: 1px solid var(--linha); }
+.faq summary { list-style: none; cursor: pointer; padding: 18px 40px 18px 0; position: relative; font-weight: 700; font-size: 1.05rem; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 6px; top: 50%; transform: translateY(-50%); font-size: 1.5rem; font-weight: 400; color: var(--acento); }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { color: var(--suave); padding: 0 0 20px; max-width: 64ch; }
+
+/* ---------- Rodapé ---------- */
+.rodape { padding: 40px var(--gut) 100px; font-size: .95rem; color: var(--suave); border-top: 1px solid var(--linha); }
+.rodape-miolo { max-width: var(--max); margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 32px; }
+.rodape strong { color: var(--ink); }
+.rodape a { color: var(--suave); }
+.rodape button { background: none; border: 0; color: var(--suave); font: inherit; text-decoration: underline; cursor: pointer; padding: 0; }
+
+/* ---------- WhatsApp flutuante ---------- */
+.zap-flutuante { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 60; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; background: #25d366; color: #fff; box-shadow: 0 10px 24px -8px rgb(0 0 0 / .5); transition: transform .15s; }
+.zap-flutuante:hover { transform: scale(1.06); }
+.zap-flutuante svg { width: 30px; height: 30px; fill: currentColor; }
+
+/* ---------- Aviso de cookies (só com o Analytics ligado) ---------- */
+.aviso-cookies { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 70; max-width: 560px; background: #141b23; color: #e8edf2; border-radius: 14px; padding: 16px 18px; display: grid; gap: 12px; font: .95rem/1.5 system-ui, sans-serif; box-shadow: 0 16px 40px -12px rgb(0 0 0 / .6); }
+.aviso-cookies a { color: #4ade80; }
+.aviso-botoes { display: flex; gap: 10px; justify-content: flex-end; }
+.aviso-botoes button { min-height: 44px; padding: 8px 18px; border-radius: 999px; border: 1px solid #334155; background: transparent; color: #e8edf2; font: 700 .95rem system-ui, sans-serif; cursor: pointer; }
+.aviso-botoes .aceitar { background: #4ade80; color: #052e16; border-color: #4ade80; }
+
+/* ---------- Animação de entrada (só com JavaScript ligado) ---------- */
+.js [data-revela] { opacity: 0; translate: 0 26px; transition: opacity .7s ease var(--atraso, 0s), translate .7s cubic-bezier(.2, .8, .2, 1) var(--atraso, 0s), transform .25s, box-shadow .25s; }
+.js [data-revela].visivel { opacity: 1; translate: 0 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js [data-revela] { opacity: 1; translate: none; }
+}

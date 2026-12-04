@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helena Prado | Psicóloga em Curitiba (demonstração)</title>
+  <meta name="description" content="Site de demonstração de um consultório de psicologia em Curitiba, criado por Gustavo Volpato.">
+  <!-- Demonstração com nomes fictícios: não deve aparecer no Google como se fosse um consultório real -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#fffcf8">
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../demo-base.css">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body data-raiz="../../">
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3zm-3.1 5.2c.2 0 .4 0 .6.4l.8 1.9c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.5.9 1.2 1.6 2 2.2.4.3.8.5 1.2.7.2.1.4.1.5-.1l.6-.8c.2-.2.3-.2.5-.1l1.8.9c.2.1.4.2.4.3.1.3 0 1-.4 1.4-.4.5-1.3.9-2 .8-1.6-.2-3.4-1.2-4.7-2.6-1.2-1.2-2.1-2.7-2.3-4.1-.1-.7.2-1.6.7-2.1.2-.3.6-.5.9-.5z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></symbol>
+    <symbol id="i-foto" viewBox="0 0 24 24"><path d="M9 3 7.2 5H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.2L15 3H9zm3 5a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></symbol>
+  </svg>
+
+  <!-- Faixa de aviso: deixa claro que é um site de exemplo -->
+  <div class="demo-aviso">
+    <span>Site de demonstração criado por Gustavo Volpato. Nome, CRP e endereço são fictícios.</span>
+    <span class="links">
+      <a href="../../index.html#demos">← Voltar aos exemplos</a>
+      <a href="https://wa.me/5541995870516" data-zap="Olá, Gustavo! Vi a demonstração de psicologia e quero um site assim.">Quero um site assim</a>
+    </span>
+  </div>
+
+  <header class="topo">
+    <div class="topo-miolo">
+      <a class="marca" href="#inicio">
+        <span class="marca-folha" aria-hidden="true"></span>
+        <span><b>Helena Prado</b><small>Psicóloga · CRP 08/XXXXX</small></span>
+      </a>
+      <nav class="nav" id="menu" aria-label="Principal">
+        <a href="#ajuda">Como posso ajudar</a>
+        <a href="#atendimento">Atendimento</a>
+        <a href="#sobre">Sobre mim</a>
+        <a href="#onde">Onde fica</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="btn btn-acento btn-topo" href="https://wa.me/5541995870516" data-zap="Olá, Gustavo! Cliquei em “Agendar” na demonstração de psicologia e quero um site assim.">Agendar</a>
+      <button class="menu-botao" type="button" data-menu-botao aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span></button>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="hero-grade">
+        <div>
+          <h1 id="hero-titulo">Psicoterapia para adultos, presencial em Curitiba e online.</h1>
+          <p class="lead">Um espaço de escuta, sem julgamentos, pra você entender o que sente e encontrar novos jeitos de lidar com o que pesa.</p>
+          <div class="hero-acoes">
+            <a class="btn btn-acento" href="https://wa.me/5541995870516" data-zap="Olá, Gustavo! Cliquei em “Agendar uma conversa” na demonstração de psicologia e quero um site assim.">
+              <svg aria-hidden="true"><use href="#i-zap"/></svg>Agendar uma conversa
+            </a>
+            <a class="btn btn-linha" href="#atendimento">Como funciona</a>
+          </div>
+          <p class="registro">Helena Prado · Psicóloga clínica · CRP 08/XXXXX</p>
+        </div>
+
+        <!-- Ilustração do consultório: janela, poltrona, mesinha e planta -->
+        <div class="cena" aria-hidden="true">
+          <svg viewBox="0 0 520 440">
+            <rect width="520" height="440" fill="#f6d7c3"/>
+            <rect y="330" width="520" height="110" fill="#efc9ae"/>
+            <polygon points="312,228 448,228 520,440 250,440" fill="#fff" opacity=".22"/>
+            <rect x="300" y="50" width="160" height="190" rx="14" fill="#fffaf4"/>
+            <rect x="312" y="62" width="136" height="166" rx="8" fill="#d6ecea"/>
+            <circle cx="410" cy="110" r="22" fill="#fff6e8"/>
+            <path d="M312 200 Q350 170 390 192 T448 186 V228 H312Z" fill="#b9dbd6"/>
+            <rect x="377" y="62" width="6" height="166" fill="#fffaf4"/>
+            <rect x="312" y="140" width="136" height="6" fill="#fffaf4"/>
+            <rect x="70" y="70" width="112" height="82" rx="6" fill="#fffaf4"/>
+            <rect x="80" y="80" width="92" height="62" rx="3" fill="#e6efe9"/>
+            <circle cx="148" cy="100" r="11" fill="#f2b999"/>
+            <path d="M80 142 L112 108 L136 128 L152 116 L172 142Z" fill="#2e7d7a"/>
+            <ellipse cx="236" cy="388" rx="206" ry="28" fill="#f4e3d3"/>
+            <ellipse cx="236" cy="388" rx="168" ry="18" fill="#efd6c1"/>
+            <rect x="116" y="342" width="11" height="30" rx="4" fill="#1b4d4b"/>
+            <rect x="285" y="342" width="11" height="30" rx="4" fill="#1b4d4b"/>
+            <rect x="112" y="198" width="188" height="132" rx="44" fill="#2e7d7a"/>
+            <rect x="98" y="272" width="216" height="74" rx="28" fill="#3a908b"/>
+            <rect x="80" y="238" width="52" height="112" rx="26" fill="#276b68"/>
+            <rect x="280" y="238" width="52" height="112" rx="26" fill="#276b68"/>
+            <rect x="152" y="226" width="104" height="58" rx="24" fill="#fdf6ef" transform="rotate(-6 204 255)"/>
+            <ellipse cx="372" cy="372" rx="30" ry="7" fill="#d9b79c" opacity=".6"/>
+            <rect x="368" y="300" width="8" height="70" rx="3" fill="#c9a185"/>
+            <ellipse cx="372" cy="300" rx="38" ry="10" fill="#fffaf4"/>
+            <rect x="358" y="276" width="22" height="22" rx="6" fill="#2e7d7a"/>
+            <path d="M380 282 q9 0 9 7 t-9 7" fill="none" stroke="#2e7d7a" stroke-width="3"/>
+            <path d="M364 268 q-6 -8 0 -16 M374 268 q-6 -8 0 -16" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+            <path d="M436 300 h60 l-8 64 h-44z" fill="#c98b6b"/>
+            <g fill="#4f8466">
+              <ellipse cx="452" cy="262" rx="12" ry="38" transform="rotate(-24 452 262)"/>
+              <ellipse cx="482" cy="258" rx="12" ry="40" transform="rotate(22 482 258)"/>
+            </g>
+            <g fill="#6e9f7f">
+              <ellipse cx="466" cy="246" rx="11" ry="44"/>
+              <ellipse cx="440" cy="286" rx="9" ry="26" transform="rotate(-52 440 286)"/>
+              <ellipse cx="494" cy="284" rx="9" ry="26" transform="rotate(50 494 284)"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== COMO POSSO AJUDAR ===================== -->
+    <section class="faixa alt" id="ajuda" aria-labelledby="ajuda-titulo">
+      <div class="miolo">
+        <div class="cab-secao" data-revela>
+          <h2 id="ajuda-titulo">Como posso ajudar</h2>
+          <p class="lead">Alguns dos temas que mais aparecem no consultório. Se o seu não está aqui, me conta.</p>
+        </div>
+        <div class="temas">
+          <article class="tema" data-revela><h3>Ansiedade e estresse</h3><p>Pra entender o que alimenta as preocupações e construir formas mais leves de lidar com o dia a dia.</p></article>
+          <article class="tema" data-revela style="--atraso:.06s"><h3>Luto e perdas</h3><p>Um espaço pra atravessar a perda no seu tempo, com acolhimento.</p></article>
+          <article class="tema" data-revela style="--atraso:.12s"><h3>Relacionamentos</h3><p>Conflitos no casal, na família ou no trabalho, e a forma como você se coloca neles.</p></article>
+          <article class="tema" data-revela><h3>Autoestima</h3><p>Olhar com mais cuidado pra forma como você se enxerga e se trata.</p></article>
+          <article class="tema" data-revela style="--atraso:.06s"><h3>Mudanças e transições</h3><p>Mudança de cidade ou de carreira, chegada de um filho, fim de um ciclo.</p></article>
+          <article class="tema" data-revela style="--atraso:.12s"><h3>Esgotamento no trabalho</h3><p>Quando o trabalho ocupa espaço demais e o cansaço não passa.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ATENDIMENTO ===================== -->
+    <section class="faixa" id="atendimento" aria-labelledby="atend-titulo">
+      <div class="miolo">
+        <div class="cab-secao" data-revela>
+          <h2 id="atend-titulo">Presencial ou online, você escolhe</h2>
+          <p class="lead">As sessões duram 50 minutos e costumam ser semanais. O sigilo é o mesmo nas duas modalidades.</p>
+        </div>
+        <div class="modos">
+          <article class="modo" data-revela>
+            <h3>Presencial</h3>
+            <p>No consultório, no Capão Raso, num ambiente tranquilo e reservado.</p>
+            <ul><li>Sessões semanais de 50 minutos</li><li>Sala com isolamento acústico</li><li>Fácil acesso de ônibus</li></ul>
+          </article>
+          <article class="modo claro" data-revela style="--atraso:.1s">
+            <h3>Online</h3>
+            <p>Por videochamada, de onde você estiver, com o mesmo cuidado.</p>
+            <ul><li>Sessões semanais de 50 minutos</li><li>Plataforma de vídeo segura</li><li>Pra quem mora longe ou tem a agenda apertada</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SOBRE ===================== -->
+    <section class="faixa alt" id="sobre" aria-labelledby="sobre-titulo">
+      <div class="miolo sobre">
+        <!-- FOTO: troque por <img src="helena.webp" alt="Helena Prado, psicóloga"> -->
+        <div class="foto" data-revela><span><svg aria-hidden="true"><use href="#i-foto"/></svg>Foto da psicóloga</span></div>
+        <div data-revela style="--atraso:.1s">
+          <h2 id="sobre-titulo">Prazer, eu sou a Helena</h2>
+          <p>Sou psicóloga clínica e atendo adultos no consultório e online. Acredito numa terapia feita em parceria: você traz o que está vivendo, e a gente constrói junto os caminhos pra lidar com isso.</p>
+          <p class="abordagem"><b>Abordagem:</b> Terapia Cognitivo-Comportamental (TCC), que trabalha a relação entre pensamentos, emoções e comportamentos.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONSULTÓRIO ===================== -->
+    <section class="faixa" aria-labelledby="fotos-titulo">
+      <div class="miolo">
+        <div class="cab-secao" data-revela>
+          <h2 id="fotos-titulo">O consultório</h2>
+          <p class="lead">Um lugar calmo, pensado pra você se sentir à vontade desde a chegada.</p>
+        </div>
+        <!-- FOTOS: troque cada bloco por <img src="..." alt="..."> -->
+        <div class="galeria">
+          <div class="foto" data-revela><span><svg aria-hidden="true"><use href="#i-foto"/></svg>Sala de atendimento</span></div>
+          <div class="foto" data-revela style="--atraso:.08s"><span><svg aria-hidden="true"><use href="#i-foto"/></svg>Recepção</span></div>
+          <div class="foto" data-revela style="--atraso:.16s"><span><svg aria-hidden="true"><use href="#i-foto"/></svg>Fachada</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ONDE FICA ===================== -->
+    <section class="faixa alt" id="onde" aria-labelledby="onde-titulo">
+      <div class="miolo local">
+        <!-- MAPA: no Google Maps, clique em Compartilhar > Incorporar um mapa, copie o <iframe> e cole no lugar deste bloco -->
+        <div class="mapa" data-revela>
+          <svg aria-hidden="true"><use href="#i-pin"/></svg>
+          <a href="https://www.google.com/maps/search/?api=1&query=Cap%C3%A3o+Raso+Curitiba" target="_blank" rel="noopener">Abrir no Google Maps</a>
+        </div>
+        <div data-revela style="--atraso:.1s">
+          <h2 id="onde-titulo">Onde fica o consultório</h2>
+          <address>Rua Exemplo, 123, sala 4<br>Capão Raso, Curitiba – PR</address>
+          <dl class="horarios">
+            <div><dt>Segunda a sexta</dt><dd>8h às 20h</dd></div>
+            <div><dt>Sábado</dt><dd>8h às 12h</dd></div>
+            <div><dt>Domingo</dt><dd>Fechado</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DÚVIDAS ===================== -->
+    <section class="faixa" id="duvidas" aria-labelledby="duvidas-titulo">
+      <div class="miolo duvidas">
+        <div data-revela>
+          <h2 id="duvidas-titulo">Dúvidas frequentes</h2>
+          <p class="lead">Se ficar alguma pergunta, é só mandar mensagem.</p>
+        </div>
+        <div class="faq" data-revela style="--atraso:.1s">
+          <details><summary>Como funciona a primeira sessão?</summary><p>É uma conversa pra gente se conhecer: você conta o que te trouxe e eu explico como funciona o processo. Sem compromisso de continuar.</p></details>
+          <details><summary>Quanto tempo dura cada sessão?</summary><p>50 minutos, geralmente uma vez por semana.</p></details>
+          <details><summary>O atendimento online funciona?</summary><p>Funciona e segue as mesmas regras de sigilo do presencial. Você só precisa de um lugar reservado e uma boa conexão.</p></details>
+          <details><summary>Você atende convênio?</summary><p>O atendimento é particular. Eu emito recibo pra você pedir reembolso, se o seu plano oferecer.</p></details>
+          <details><summary>Quanto custa?</summary><p>Os valores são informados pelo WhatsApp.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CHAMADA FINAL ===================== -->
+    <section class="final" aria-labelledby="final-titulo">
+      <div class="final-miolo">
+        <div>
+          <h2 id="final-titulo">Quando você quiser, é só chamar.</h2>
+          <p>Respondo as mensagens em horário comercial, com toda a discrição.</p>
+        </div>
+        <a class="btn btn-acento" href="https://wa.me/5541995870516" data-zap="Olá, Gustavo! Cliquei em “Agendar uma conversa” na demonstração de psicologia e quero um site assim.">
+          <svg aria-hidden="true"><use href="#i-zap"/></svg>Agendar uma conversa
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape-miolo">
+      <p><strong>Helena Prado</strong> · Psicóloga · CRP 08/XXXXX<br>Rua Exemplo, 123, sala 4 · Capão Raso, Curitiba – PR</p>
+      <p>Site de demonstração criado por <a href="../../index.html">Gustavo Volpato</a> <button type="button" data-cookies hidden>Cookies</button></p>
+    </div>
+  </footer>
+
+  <a class="zap-flutuante" href="https://wa.me/5541995870516" data-zap="Olá, Gustavo! Vi a demonstração de psicologia e quero um site assim." aria-label="Conversar no WhatsApp">
+    <svg aria-hidden="true"><use href="#i-zap"/></svg>
+  </a>
+
+  <script src="../../assets/js/config.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+</body>
+</html>

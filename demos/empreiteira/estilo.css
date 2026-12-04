@@ -1,0 +1,117 @@
+/*
+  DEMO — EMPREITEIRA (estrutura baseada no site da Emobras)
+  VOZ     direta e firme, de quem entrega obra
+  IDEIA   o canteiro: concreto, tijolo, andaime e o amarelo da sinalização
+  CORES   cinza-concreto (fundo), preto (texto e faixas), amarelo de obra (ação e destaque)
+  FONTE   Archivo (Google Fonts), robusta
+*/
+
+:root {
+  color-scheme: light;
+  --bg: #f2f2ef;
+  --bg-2: #e4e4e0;
+  --ink: #141414;
+  --suave: #55554f;
+  --acento: #ffd400;
+  --acento-ink: #141414;
+  --card: #ffffff;
+  --linha: #d4d4ce;
+  --raio: 6px;
+  --fonte-titulo: "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --fonte-texto: "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+h1, h2 { font-weight: 800; letter-spacing: -.03em; }
+h3 { font-weight: 700; }
+.btn { border-radius: 4px; text-transform: uppercase; letter-spacing: .04em; font-size: .92rem; }
+.btn-acento { box-shadow: 4px 4px 0 var(--ink); }
+.btn-acento:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); filter: none; }
+.btn-escuro { background: var(--ink); color: var(--acento); }
+
+/* Topo */
+.topo { background: var(--bg); }
+.marca-prumo { width: 40px; height: 40px; background: var(--acento); display: grid; place-items: center; border-radius: 4px; flex: none; }
+.marca-prumo svg { width: 22px; height: 22px; fill: var(--ink); }
+.marca b { display: block; font: 900 1.25rem/1 var(--fonte-titulo); letter-spacing: .06em; color: var(--ink); }
+.marca small { display: block; font-size: .78rem; color: var(--suave); margin-top: 2px; }
+
+/* Hero */
+.hero { position: relative; overflow: hidden; isolation: isolate; padding: clamp(28px, 5vw, 64px) var(--gut) clamp(56px, 7vw, 96px); }
+.hero-grade { max-width: var(--max); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
+.hero h1 { font-size: clamp(2.3rem, 5.6vw, 3.9rem); }
+.hero h1 mark { background: linear-gradient(transparent 58%, var(--acento) 58%); color: inherit; padding: 0 .08em; }
+.hero .lead { font-size: 1.15rem; margin-top: 20px; color: #3f3f3a; }
+.hero-acoes { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+.garantias { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 10px; }
+.garantias li { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+.garantias svg { width: 22px; height: 22px; padding: 3px; background: var(--ink); fill: var(--acento); border-radius: 3px; flex: none; }
+.cena svg { width: 100%; height: auto; }
+.faixa-zebra { height: 16px; background: repeating-linear-gradient(135deg, var(--ink) 0 18px, var(--acento) 18px 36px); }
+@media (max-width: 860px) { .hero-grade { grid-template-columns: minmax(0, 1fr); } }
+
+/* Serviços */
+.servicos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2px; background: var(--linha); border: 2px solid var(--linha); }
+.servico { background: var(--card); padding: 28px 26px; transition: background-color .2s; }
+.servico:hover { background: #fffbe0; }
+.servico svg { width: 40px; height: 40px; fill: var(--ink); background: var(--acento); padding: 8px; border-radius: 4px; margin-bottom: 18px; }
+.servico p { color: var(--suave); margin-top: 8px; }
+@media (max-width: 900px) { .servicos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .servicos { grid-template-columns: minmax(0, 1fr); } }
+
+/* Como trabalhamos (faixa preta) */
+.escuro { background: var(--ink); color: #f2f2ef; }
+.escuro .lead { color: #b9b9b2; }
+.passos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; counter-reset: passo; }
+.passos li { border-top: 4px solid var(--acento); padding-top: 20px; }
+.passos li::before { counter-increment: passo; content: counter(passo, decimal-leading-zero); display: block; font: 900 3rem/1 var(--fonte-titulo); color: var(--acento); margin-bottom: 14px; }
+.passos p { color: #b9b9b2; margin-top: 8px; }
+@media (max-width: 900px) { .passos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .passos { grid-template-columns: minmax(0, 1fr); } }
+
+/* Obra em andamento: do chão ao telhado */
+.andamento { margin-top: 56px; display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(24px, 4vw, 56px); align-items: center; background: #1f1f1f; border-radius: var(--raio); padding: clamp(22px, 4vw, 40px); }
+.andamento .selo { display: inline-block; background: var(--acento); color: var(--ink); font-weight: 800; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; padding: 4px 10px; border-radius: 3px; margin-bottom: 14px; }
+.andamento p { color: #b9b9b2; margin-top: 8px; }
+.etapas { display: grid; gap: 16px; }
+.etapa { display: grid; grid-template-columns: 9.5em minmax(0, 1fr) 3.2em; gap: 12px; align-items: center; font-weight: 600; }
+.etapa .barra { height: 12px; background: #333; border-radius: 2px; overflow: hidden; }
+.etapa .barra i { display: block; height: 100%; width: var(--p); background: repeating-linear-gradient(135deg, var(--acento) 0 10px, #e6bf00 10px 20px); }
+.etapa b { text-align: right; color: var(--acento); font-variant-numeric: tabular-nums; }
+@media (max-width: 800px) { .andamento { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 480px) { .etapa { grid-template-columns: 7.5em minmax(0, 1fr) 3em; font-size: .9rem; } }
+
+/* Galeria de obras */
+.galeria { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.galeria figure { margin: 0; position: relative; }
+.galeria .foto { border-radius: var(--raio); aspect-ratio: 4 / 3; }
+.galeria figure:nth-child(1) { grid-column: span 2; grid-row: span 2; }
+.galeria figure:nth-child(1) .foto { aspect-ratio: auto; height: 100%; min-height: 280px; }
+.galeria figcaption { position: absolute; left: 10px; bottom: 10px; background: var(--ink); color: #fff; font-size: .82rem; font-weight: 600; padding: 5px 10px; border-radius: 3px; }
+.galeria figure:nth-child(3n+1) .foto { --foto: #c9c4b8; }
+.galeria figure:nth-child(3n+2) .foto { --foto: #b9b2a5; }
+.galeria figure:nth-child(3n) .foto { --foto: #d6d1c6; }
+@media (max-width: 700px) {
+  .galeria { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .galeria figure:nth-child(1) { grid-column: 1 / -1; grid-row: auto; }
+  .galeria figure:nth-child(1) .foto { aspect-ratio: 4 / 3; min-height: 0; }
+}
+
+/* Orçamento (faixa amarela) */
+.orcamento { background: var(--acento); color: var(--ink); padding: clamp(56px, 8vw, 96px) var(--gut); }
+.orcamento-miolo { max-width: var(--max); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
+.orcamento h2 { font-size: clamp(2rem, 4.4vw, 3.2rem); }
+.orcamento p { margin-top: 12px; font-weight: 500; }
+.orcamento .btn { margin-top: 26px; }
+.lista-envio { background: var(--ink); color: #f2f2ef; padding: 26px; border-radius: var(--raio); }
+.lista-envio h3 { color: var(--acento); }
+.lista-envio ol { margin: 14px 0 0; padding-left: 22px; display: grid; gap: 8px; }
+@media (max-width: 800px) { .orcamento-miolo { grid-template-columns: minmax(0, 1fr); } }
+
+/* Onde atendemos + dúvidas */
+.fim-grade { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); align-items: start; }
+.fim-grade address { font-style: normal; color: var(--suave); margin: 12px 0 20px; }
+.fim-grade .mapa { margin-bottom: 22px; border-radius: var(--raio); }
+@media (max-width: 860px) { .fim-grade { grid-template-columns: minmax(0, 1fr); } }
+
+.rodape { background: var(--ink); color: #b9b9b2; border-top: 0; }
+.rodape strong { color: #fff; }
+.rodape a, .rodape button { color: #b9b9b2; }

@@ -1,0 +1,93 @@
+/*
+  DEMO — PSICOLOGIA
+  VOZ     acolhedora e calma: pouca cor, bastante respiro
+  IDEIA   o consultório: luz de janela, poltrona, planta
+  CORES   branco quente, pêssego (apoio), verde-azulado profundo (texto e ações)
+  FONTE   Outfit (Google Fonts), arredondada e tranquila
+*/
+
+:root {
+  color-scheme: light;
+  --bg: #fffcf8;
+  --bg-2: #f8efe7;
+  --ink: #12343b;
+  --suave: #4a6267;
+  --acento: #2e7d7a;
+  --acento-ink: #ffffff;
+  --pessego: #f6d7c3;
+  --card: #ffffff;
+  --linha: #eadfd5;
+  --raio: 20px;
+  --fonte-titulo: "Outfit", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --fonte-texto: "Outfit", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+h1, h2, h3 { font-weight: 600; }
+
+.marca b { font: 600 1.15rem/1.1 var(--fonte-titulo); color: var(--ink); display: block; }
+.marca small { font-size: .8rem; color: var(--suave); }
+.marca-folha { width: 34px; height: 34px; border-radius: 50% 50% 50% 8px; background: var(--acento); flex: none; }
+
+/* Hero */
+.hero { padding: clamp(28px, 5vw, 64px) var(--gut) clamp(56px, 7vw, 96px); }
+.hero-grade { max-width: var(--max); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+.hero .lead { font-size: 1.15rem; margin-top: 20px; }
+.hero-acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.registro { margin-top: 22px; color: var(--suave); font-size: .95rem; }
+.cena { background: var(--pessego); border-radius: 32px; overflow: hidden; }
+.cena svg { width: 100%; height: auto; }
+@media (max-width: 860px) { .hero-grade { grid-template-columns: minmax(0, 1fr); } }
+
+/* Como posso ajudar */
+.temas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.tema { background: var(--card); border: 1px solid var(--linha); border-radius: var(--raio); padding: 24px; }
+.tema::before { content: ""; display: block; width: 28px; height: 28px; border-radius: 50%; background: var(--pessego); margin-bottom: 16px; box-shadow: 10px 0 0 -4px var(--acento); }
+.tema p { color: var(--suave); margin-top: 8px; }
+@media (max-width: 900px) { .temas { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .temas { grid-template-columns: minmax(0, 1fr); } }
+
+/* Modalidades */
+.modos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.modo { border-radius: var(--raio); padding: 28px; background: var(--acento); color: #fff; }
+.modo.claro { background: var(--card); color: var(--ink); border: 1px solid var(--linha); }
+.modo p { margin-top: 10px; opacity: .92; }
+.modo ul { margin: 16px 0 0; padding-left: 20px; }
+.modo li { margin-top: 6px; }
+@media (max-width: 700px) { .modos { grid-template-columns: minmax(0, 1fr); } }
+
+/* Sobre */
+.sobre { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
+.sobre .foto { aspect-ratio: 4 / 5; --foto: #e8d5c6; }
+.sobre p { color: var(--suave); margin-top: 14px; }
+.sobre .abordagem { margin-top: 22px; padding: 18px 20px; border-radius: 16px; background: var(--bg-2); color: var(--ink); }
+@media (max-width: 760px) { .sobre { grid-template-columns: minmax(0, 1fr); } .sobre .foto { max-width: 360px; } }
+
+/* Fotos do consultório */
+.galeria { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 14px; }
+.galeria .foto:nth-child(1) { --foto: #dfe9e7; }
+.galeria .foto:nth-child(2) { --foto: #f1dccd; }
+.galeria .foto:nth-child(3) { --foto: #e6e0d6; }
+@media (max-width: 700px) { .galeria { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .galeria .foto:first-child { grid-column: 1 / -1; } }
+
+/* Onde atendo */
+.local { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 56px); align-items: start; }
+.local address { font-style: normal; margin: 14px 0 24px; color: var(--suave); }
+@media (max-width: 800px) { .local { grid-template-columns: minmax(0, 1fr); } }
+
+/* Dúvidas */
+.duvidas { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 64px); }
+@media (max-width: 800px) { .duvidas { grid-template-columns: minmax(0, 1fr); } }
+
+/* Chamada final */
+.final { background: var(--ink); color: #fff; padding: clamp(56px, 8vw, 96px) var(--gut); }
+.final-miolo { max-width: var(--max); margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; }
+.final p { margin-top: 10px; opacity: .85; max-width: 52ch; }
+.final .btn-acento { background: var(--pessego); color: var(--ink); }
+
+/* Toques de acabamento */
+.hero { position: relative; overflow: hidden; isolation: isolate; }
+.hero::before { content: ""; position: absolute; z-index: -1; width: 520px; height: 520px; left: -220px; top: -200px; border-radius: 50%; background: radial-gradient(circle, #f9e6d8, transparent 70%); }
+.marca small { display: block; }
+.cena { box-shadow: 0 30px 60px -30px rgb(18 52 59 / .35); }
+.tema { transition: transform .25s, box-shadow .25s; }
+.tema:hover { transform: translateY(-4px); box-shadow: 0 18px 40px -24px rgb(18 52 59 / .35); }
+.btn-acento { box-shadow: 0 10px 24px -12px rgb(46 125 122 / .8); }
