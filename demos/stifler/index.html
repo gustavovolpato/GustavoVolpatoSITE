@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stifler Barbershop | Cidade Industrial, Curitiba</title>
+  <meta name="description" content="Stifler Barbershop, barbearia na Cidade Industrial de Curitiba. Clube de assinatura com corte e barba ilimitados. Agende pelo WhatsApp.">
+  <!-- Proposta de site: não deve ser indexada pelo Google -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Yellowtail&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="img/fachada.webp">
+  <link rel="stylesheet" href="../demo-base.css">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body data-raiz="../../">
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3zm-3.1 5.2c.2 0 .4 0 .6.4l.8 1.9c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.5.9 1.2 1.6 2 2.2.4.3.8.5 1.2.7.2.1.4.1.5-.1l.6-.8c.2-.2.3-.2.5-.1l1.8.9c.2.1.4.2.4.3.1.3 0 1-.4 1.4-.4.5-1.3.9-2 .8-1.6-.2-3.4-1.2-4.7-2.6-1.2-1.2-2.1-2.7-2.3-4.1-.1-.7.2-1.6.7-2.1.2-.3.6-.5.9-.5z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></symbol>
+    <symbol id="i-tesoura" viewBox="0 0 24 24"><path d="M9.64 7.64c.23-.5.36-1.05.36-1.64 0-2.21-1.79-4-4-4S2 3.79 2 6s1.79 4 4 4c.59 0 1.14-.13 1.64-.36L10 12l-2.36 2.36C7.14 14.13 6.59 14 6 14c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4c0-.59-.13-1.14-.36-1.64L12 14l7 7h3v-1L9.64 7.64zM6 8c-1.1 0-2-.89-2-2s.9-2 2-2 2 .89 2 2-.9 2-2 2zm0 12c-1.1 0-2-.89-2-2s.9-2 2-2 2 .89 2 2-.9 2-2 2zm6-7.5c-.28 0-.5-.22-.5-.5s.22-.5.5-.5.5.22.5.5-.22.5-.5.5zM19 3l-6 6 2 2 7-7V3z"/></symbol>
+    <symbol id="i-barba" viewBox="0 0 24 24"><path d="M4 4v6c0 5 3.6 10 8 10s8-5 8-10V4h-2v4c0 1.5-1.4 2.6-3 2.2-1-.3-2-.6-3-.6s-2 .3-3 .6C7.4 10.6 6 9.5 6 8V4H4zm8 8.2c1.6 0 3 .6 3 1.3 0 .5-1.3.9-3 .9s-3-.4-3-.9c0-.7 1.4-1.3 3-1.3z"/></symbol>
+    <symbol id="i-combo" viewBox="0 0 24 24"><path d="m12 2 2.6 6.3L21 9l-5 4.3L17.6 20 12 16.6 6.4 20 8 13.3 3 9l6.4-.7z"/></symbol>
+    <symbol id="i-relogio" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.4 3.5 2.1-1 1.7L11 13V6h2z"/></symbol>
+    <symbol id="i-selo" viewBox="0 0 24 24"><path d="M12 1 9.5 3.3 6.2 3l-.8 3.2L2.6 8l1.3 3-1.3 3 2.8 1.8.8 3.2 3.3-.3L12 21l2.5-2.3 3.3.3.8-3.2 2.8-1.8-1.3-3 1.3-3-2.8-1.8-.8-3.2-3.3.3zm-1.2 14.2L7.4 12l1.4-1.4 2 2 4.4-4.4 1.4 1.4z"/></symbol>
+    <symbol id="i-cifrao" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 15.9V19h-2v-1.1c-1.7-.3-3-1.4-3.1-3h2c.1.8.9 1.4 2.1 1.4 1.3 0 2-.6 2-1.3 0-.8-.6-1.2-2.2-1.6-2-.5-3.5-1.2-3.5-3.1 0-1.4 1.1-2.5 2.7-2.9V6h2v1.4c1.6.4 2.6 1.6 2.6 3h-2c-.1-.8-.7-1.3-1.8-1.3s-1.7.5-1.7 1.2c0 .7.6 1 2.2 1.4 1.9.5 3.5 1.2 3.5 3.3 0 1.5-1.1 2.6-2.8 2.9z"/></symbol>
+  </svg>
+
+  <div class="demo-aviso">
+    <span>Proposta de site criada por Gustavo Volpato</span>
+    <span class="links">
+      <a href="https://wa.me/5541995870516" data-zap="Olá, Gustavo! Vi a proposta de site da Stifler Barbershop e quero um site assim.">Quero um site assim</a>
+    </span>
+  </div>
+
+  <header class="topo">
+    <div class="topo-miolo">
+      <a class="marca" href="#inicio" aria-label="Stifler Barbershop, início">
+        <span class="marca-nome">Stifler</span>
+        <span class="marca-sub"><i aria-hidden="true">★</i> Barbershop <i aria-hidden="true">★</i></span>
+      </a>
+      <nav class="nav" id="menu" aria-label="Principal">
+        <a href="#planos">Planos</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#onde">Onde fica</a>
+      </nav>
+      <a class="btn btn-ouro btn-topo" href="https://wa.me/5541984340954?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Stifler%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar</a>
+      <button class="menu-botao" type="button" data-menu-botao aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span></button>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <img class="hero-foto" src="img/fachada.webp" alt="Fachada da Stifler Barbershop, preta com o letreiro dourado" width="1000" height="1777" fetchpriority="high">
+      <div class="hero-miolo">
+        <p class="estrelas" aria-hidden="true">★ ★ ★</p>
+        <h1 id="hero-titulo">Seu visual <span class="ouro">sempre em dia</span></h1>
+        <p class="hero-sub">Barbearia na Cidade Industrial de Curitiba, com clube de assinatura de corte e barba.</p>
+        <div class="hero-acoes">
+          <a class="btn btn-ouro" href="https://wa.me/5541984340954?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Stifler%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-zap"/></svg>Agendar no WhatsApp</a>
+          <a class="btn btn-contorno" href="#planos">Ver planos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CLUBE DE ASSINATURA ===================== -->
+    <section class="faixa planos" id="planos" aria-labelledby="planos-titulo">
+      <div class="miolo">
+        <header class="cab-secao centro" data-revela>
+          <p class="sobre-titulo">★ Clube de assinatura ★</p>
+          <h2 id="planos-titulo">Escolha o plano que combina <span class="ouro">com você</span></h2>
+          <p class="lead">E mantenha seu visual sempre em dia.</p>
+        </header>
+
+        <div class="planos-grade">
+          <article class="plano" data-revela>
+            <svg class="plano-ico" aria-hidden="true"><use href="#i-tesoura"/></svg>
+            <h3>Corte<br>Ilimitado</h3>
+            <p class="preco"><small>R$</small><b>85</b><span>,00<br><em>/mês</em></span></p>
+            <a class="btn btn-contorno" href="https://wa.me/5541984340954?text=Ol%C3%A1!%20Quero%20assinar%20o%20plano%20Corte%20Ilimitado%20(R%2485%2Fm%C3%AAs)." target="_blank" rel="noopener">Quero esse plano</a>
+          </article>
+
+          <article class="plano plano-destaque" data-revela style="--atraso:.08s">
+            <p class="plano-tag">★ Combo completo ★</p>
+            <svg class="plano-ico" aria-hidden="true"><use href="#i-combo"/></svg>
+            <h3>Cabelo e Barba<br>Ilimitados</h3>
+            <p class="preco"><small>R$</small><b>165</b><span>,90<br><em>/mês</em></span></p>
+            <a class="btn btn-ouro" href="https://wa.me/5541984340954?text=Ol%C3%A1!%20Quero%20assinar%20o%20plano%20Cabelo%20e%20Barba%20Ilimitados%20(R%24165%2C90%2Fm%C3%AAs)." target="_blank" rel="noopener">Quero esse plano</a>
+          </article>
+
+          <article class="plano" data-revela style="--atraso:.16s">
+            <svg class="plano-ico" aria-hidden="true"><use href="#i-barba"/></svg>
+            <h3>Barba<br>Ilimitada</h3>
+            <p class="preco"><small>R$</small><b>112</b><span>,90<br><em>/mês</em></span></p>
+            <a class="btn btn-contorno" href="https://wa.me/5541984340954?text=Ol%C3%A1!%20Quero%20assinar%20o%20plano%20Barba%20Ilimitada%20(R%24112%2C90%2Fm%C3%AAs)." target="_blank" rel="noopener">Quero esse plano</a>
+          </article>
+        </div>
+
+        <ul class="beneficios" data-revela>
+          <li><svg aria-hidden="true"><use href="#i-selo"/></svg>Atendimento de qualidade</li>
+          <li><svg aria-hidden="true"><use href="#i-relogio"/></svg>Praticidade</li>
+          <li><svg aria-hidden="true"><use href="#i-cifrao"/></svg>Economia pra quem cuida do visual sempre</li>
+        </ul>
+        <p class="centro"><a class="link-ouro" href="https://wa.me/5541984340954?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20os%20planos%20de%20assinatura%20da%20Stifler." target="_blank" rel="noopener">Entre em contato e garanta seu plano →</a></p>
+      </div>
+    </section>
+
+    <!-- ===================== MIMO DO ASSINANTE ===================== -->
+    <section class="faixa alt mimo" aria-labelledby="mimo-titulo">
+      <div class="miolo mimo-grade">
+        <img class="mimo-foto" src="img/mimo-assinante.webp" alt="Doce embalado com o cartão “Parabéns pelo seu dia!” da Stifler Barbershop" width="1000" height="1778" loading="lazy" data-revela>
+        <div data-revela>
+          <p class="sobre-titulo">★ Mimo do assinante ★</p>
+          <h2 id="mimo-titulo">Assinante ganha um mimo <span class="ouro">no aniversário</span></h2>
+          <p class="lead">Um presente da casa pra comemorar o seu dia, pra quem faz parte do clube.</p>
+          <a class="btn btn-ouro" href="https://wa.me/5541984340954?text=Ol%C3%A1!%20Quero%20fazer%20parte%20do%20clube%20de%20assinatura%20da%20Stifler." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-zap"/></svg>Quero entrar no clube</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVIÇOS ===================== -->
+    <section class="faixa servicos" id="servicos" aria-labelledby="servicos-titulo">
+      <div class="miolo">
+        <header class="cab-secao centro" data-revela>
+          <p class="sobre-titulo">★ Serviços ★</p>
+          <h2 id="servicos-titulo">Do corte à barba, <span class="ouro">na régua</span></h2>
+          <p class="lead">Valores avulsos: consulte pelo WhatsApp.</p>
+        </header>
+        <div class="servicos-grade">
+          <article class="servico" data-revela>
+            <img src="img/degrade.webp" alt="Corte masculino degradê visto de lado" width="1000" height="1331" loading="lazy">
+            <div class="servico-txt">
+              <h3>Corte masculino</h3>
+              <a class="btn btn-ouro" href="https://wa.me/5541984340954?text=Ol%C3%A1!%20Quero%20agendar%20corte%20masculino." target="_blank" rel="noopener">Agendar</a>
+            </div>
+          </article>
+          <article class="servico" data-revela style="--atraso:.06s">
+            <img src="img/cacheado-fade.webp" alt="Corte com tesoura em cabelo cacheado, com fade nas laterais" width="1000" height="999" loading="lazy">
+            <div class="servico-txt">
+              <h3>Corte com tesoura</h3>
+              <a class="btn btn-ouro" href="https://wa.me/5541984340954?text=Ol%C3%A1!%20Quero%20agendar%20corte%20com%20tesoura." target="_blank" rel="noopener">Agendar</a>
+            </div>
+          </article>
+          <article class="servico" data-revela style="--atraso:.12s">
+            <img src="img/trancas.webp" alt="Tranças nagô feitas na Stifler" width="1000" height="1333" loading="lazy">
+            <div class="servico-txt">
+              <h3>Penteados afro e tranças</h3>
+              <a class="btn btn-ouro" href="https://wa.me/5541984340954?text=Ol%C3%A1!%20Quero%20agendar%20penteado%20afro%20%2F%20tran%C3%A7as." target="_blank" rel="noopener">Agendar</a>
+            </div>
+          </article>
+          <article class="servico" data-revela>
+            <img src="img/barba-toalha.webp" alt="Cliente fazendo a barba com toalha quente" width="1000" height="1332" loading="lazy">
+            <div class="servico-txt">
+              <h3>Barba</h3>
+              <a class="btn btn-ouro" href="https://wa.me/5541984340954?text=Ol%C3%A1!%20Quero%20agendar%20barba." target="_blank" rel="noopener">Agendar</a>
+            </div>
+          </article>
+          <article class="servico" data-revela style="--atraso:.06s">
+            <img src="img/social-perfil.webp" alt="Corte social masculino visto de perfil" width="1000" height="1333" loading="lazy">
+            <div class="servico-txt">
+              <h3>Corte social</h3>
+              <a class="btn btn-ouro" href="https://wa.me/5541984340954?text=Ol%C3%A1!%20Quero%20agendar%20corte%20social." target="_blank" rel="noopener">Agendar</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GALERIA ===================== -->
+    <section class="faixa alt galeria" id="galeria" aria-labelledby="galeria-titulo">
+      <div class="miolo">
+        <header class="cab-secao centro" data-revela>
+          <p class="sobre-titulo">★ Galeria ★</p>
+          <h2 id="galeria-titulo">Por dentro da <span class="ouro">Stifler</span></h2>
+        </header>
+        <div class="galeria-grade">
+          <button class="g-item" type="button" data-revela><img src="img/cadeiras.webp" alt="Cadeiras de barbeiro e bancada com espelhos" width="1000" height="1777" loading="lazy"></button>
+          <button class="g-item" type="button" data-revela style="--atraso:.06s"><img src="img/equipe.webp" alt="Barbeiros atendendo clientes no salão" width="1000" height="1777" loading="lazy"></button>
+          <button class="g-item" type="button" data-revela style="--atraso:.12s"><img src="img/pompadour.webp" alt="Acabamento de corte com fade e topete" width="1000" height="1332" loading="lazy"></button>
+          <button class="g-item" type="button" data-revela style="--atraso:.18s"><img src="img/corte-social.webp" alt="Cliente com corte social no salão" width="1000" height="750" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ONDE FICA ===================== -->
+    <section class="faixa onde" id="onde" aria-labelledby="onde-titulo">
+      <div class="miolo onde-grade">
+        <div data-revela>
+          <p class="sobre-titulo">★ Onde fica ★</p>
+          <h2 id="onde-titulo">Vem pra <span class="ouro">Stifler</span></h2>
+          <p class="endereco"><svg aria-hidden="true"><use href="#i-pin"/></svg><span>R. Pedro Gusso, 3449<br>Cidade Industrial de Curitiba<br>Curitiba – PR, 81315-000</span></p>
+          <p class="endereco"><svg aria-hidden="true"><use href="#i-relogio"/></svg><span>Horário: <span class="confirmar">[CONFIRMAR]</span></span></p>
+          <div class="onde-acoes">
+            <a class="btn btn-contorno" href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Pedro%20Gusso%2C%203449%20-%20Cidade%20Industrial%20de%20Curitiba%2C%20Curitiba%20-%20PR%2C%2081315-000" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Como chegar</a>
+            <a class="btn btn-ouro" href="https://wa.me/5541984340954?text=Ol%C3%A1!%20Vi%20o%20endere%C3%A7o%20no%20site%20da%20Stifler%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-zap"/></svg>Agendar</a>
+          </div>
+        </div>
+        <a class="onde-foto" href="https://www.google.com/maps/search/?api=1&amp;query=R.%20Pedro%20Gusso%2C%203449%20-%20Cidade%20Industrial%20de%20Curitiba%2C%20Curitiba%20-%20PR%2C%2081315-000" target="_blank" rel="noopener" data-revela>
+          <img src="img/fachada.webp" alt="Fachada da Stifler Barbershop" width="1000" height="1777" loading="lazy">
+          <span><svg aria-hidden="true"><use href="#i-pin"/></svg>Abrir no Google Maps</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===================== CHAMADA FINAL ===================== -->
+    <section class="final" aria-labelledby="final-titulo">
+      <div class="final-miolo">
+        <h2 id="final-titulo">Bora ficar na régua?</h2>
+        <a class="btn btn-preto" href="https://wa.me/5541984340954?text=Ol%C3%A1!%20Bora%20ficar%20na%20r%C3%A9gua!%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20Stifler." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-zap"/></svg>Agendar no WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape-miolo">
+      <p class="rodape-marca"><span class="marca-nome">Stifler</span><span class="marca-sub">★ Barbershop ★</span></p>
+      <p>R. Pedro Gusso, 3449 · Cidade Industrial de Curitiba<br>Curitiba – PR, 81315-000<br><a href="https://wa.me/5541984340954?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Stifler%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">WhatsApp (41) 98434-0954</a></p>
+      <p>Proposta de site criada por <a href="../../index.html">Gustavo Volpato</a> <button type="button" data-cookies hidden>Cookies</button></p>
+    </div>
+  </footer>
+
+  <a class="zap-flutuante" href="https://wa.me/5541984340954?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Stifler%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Agendar no WhatsApp da Stifler">
+    <svg aria-hidden="true"><use href="#i-zap"/></svg>
+  </a>
+
+  <!-- Lightbox da galeria -->
+  <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Foto ampliada">
+    <button class="lb-x" type="button" aria-label="Fechar">×</button>
+    <button class="lb-seta lb-ant" type="button" aria-label="Foto anterior">‹</button>
+    <img alt="">
+    <button class="lb-seta lb-prox" type="button" aria-label="Próxima foto">›</button>
+  </div>
+
+  <script src="../../assets/js/config.js" defer></script>
+  <script src="../../assets/js/main.js" defer></script>
+  <script>
+    // Lightbox simples: clica, abre grande, setas, Esc
+    (function () {
+      var itens = [].slice.call(document.querySelectorAll(".g-item")), lb = document.getElementById("lb"), img = lb.querySelector("img"), i = 0, volta;
+      function mostra(n) { i = (n + itens.length) % itens.length; var f = itens[i].querySelector("img"); img.src = f.src; img.alt = f.alt; }
+      function abre(n) { volta = document.activeElement; lb.hidden = false; document.body.style.overflow = "hidden"; mostra(n); lb.querySelector(".lb-x").focus(); }
+      function fecha() { lb.hidden = true; document.body.style.overflow = ""; if (volta) volta.focus(); }
+      itens.forEach(function (b, n) { b.addEventListener("click", function () { abre(n); }); });
+      lb.querySelector(".lb-x").addEventListener("click", fecha);
+      lb.querySelector(".lb-ant").addEventListener("click", function () { mostra(i - 1); });
+      lb.querySelector(".lb-prox").addEventListener("click", function () { mostra(i + 1); });
+      lb.addEventListener("click", function (e) { if (e.target === lb) fecha(); });
+      document.addEventListener("keydown", function (e) {
+        if (lb.hidden) return;
+        if (e.key === "Escape") fecha(); else if (e.key === "ArrowLeft") mostra(i - 1); else if (e.key === "ArrowRight") mostra(i + 1);
+      });
+      var x0 = null;
+      lb.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+      lb.addEventListener("touchend", function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) mostra(i + (dx < 0 ? 1 : -1)); x0 = null; });
+    })();
+  </script>
+</body>
+</html>
